@@ -117,12 +117,12 @@ const Homepage = () => {
               <div className="lg:col-span-5 space-y-8">
                 
                 {/* Video Placeholder Space */}
-                <div className="bg-acencia-blue border border-acencia-blue-light rounded-lg h-48 flex items-center justify-center">
-                  <div className="text-center text-acencia-blue-light">
-                    <svg className="w-12 h-12 mx-auto mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <div className="bg-white border border-gray-200 rounded-lg h-48 flex items-center justify-center shadow-sm hover:shadow-md transition-all duration-300 hover:border-acencia-orange group">
+                  <div className="text-center text-acencia">
+                    <svg className="w-12 h-12 mx-auto mb-2 group-hover:text-acencia-orange transition-colors duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1} d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
                     </svg>
-                    <span className="text-sm">Video Platzhalter</span>
+                    <span className="text-sm group-hover:text-acencia-orange transition-colors duration-300">Video Platzhalter</span>
                   </div>
                 </div>
                 
@@ -134,13 +134,13 @@ const Homepage = () => {
                       <Link 
                         key={index}
                         to={area.link}
-                        className="group bg-acencia-blue border border-acencia-blue-light rounded-lg p-4 hover:border-acencia-orange hover:shadow-sm transition-all duration-200"
+                        className="group bg-white border border-gray-200 rounded-lg p-4 hover:border-acencia-orange hover:shadow-lg hover:-translate-y-1 transition-all duration-300 hover:bg-gray-50"
                       >
                         <div className="text-center">
-                          <h4 className="text-sm font-medium text-white mb-1">
+                          <h4 className="text-sm font-medium text-acencia mb-1 group-hover:text-acencia-orange transition-colors duration-300">
                             {area.title}
                           </h4>
-                          <p className="text-xs text-acencia-blue-light">
+                          <p className="text-xs text-gray-600 group-hover:text-acencia transition-colors duration-300">
                             {area.subtitle}
                           </p>
                         </div>
@@ -149,26 +149,26 @@ const Homepage = () => {
                   </div>
                 </div>
 
-                {/* Professional Onboarding Card */}
-                <div className="bg-acencia-orange border border-acencia-orange-light rounded-lg p-4">
+                {/* Professional Onboarding Card - Green Theme */}
+                <div className="bg-gradient-to-r from-green-500 to-green-600 border border-green-400 rounded-lg p-4 shadow-md hover:shadow-lg hover:from-green-600 hover:to-green-700 transition-all duration-300 hover:-translate-y-1">
                   <div className="flex items-center justify-between">
                     <div className="flex items-center space-x-3">
-                      <div className="w-8 h-8 bg-white rounded-full flex items-center justify-center">
-                        <CheckCircle className="w-4 h-4 text-acencia-orange" />
+                      <div className="w-8 h-8 bg-white rounded-full flex items-center justify-center shadow-sm">
+                        <CheckCircle className="w-4 h-4 text-green-600" />
                       </div>
                       
                       <div>
                         <h3 className="text-base font-heading font-semibold text-white">
                           <span className="text-white">0,00 €</span> Onboarding
                         </h3>
-                        <p className="text-sm text-acencia-orange-light">
+                        <p className="text-sm text-green-100">
                           Bis zum <span className="font-medium">01.01.2027</span>
                         </p>
                       </div>
                     </div>
                     
                     <div className="text-right">
-                      <p className="text-xs text-acencia-orange-light uppercase tracking-wide font-medium">
+                      <p className="text-xs text-green-100 uppercase tracking-wide font-medium">
                         Kostenfrei
                       </p>
                     </div>
