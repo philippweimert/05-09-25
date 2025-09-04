@@ -24,7 +24,7 @@ const Footer = () => {
                 {/* LinkedIn Button */}
                 <button
                   onClick={() => window.open('https://www.linkedin.com/company/acencia/', '_blank')}
-                  className="flex items-center justify-center w-10 h-10 bg-gray-200 hover:bg-orange-100 text-gray-600 hover:text-orange-600 rounded-lg transition-all duration-150 ease-out focus:outline-none focus:ring-2 focus:ring-orange-500 focus:ring-offset-2"
+                  className="flex items-center justify-center w-10 h-10 bg-acencia-blue hover:bg-acencia-orange text-white hover:text-white rounded-lg transition-all duration-150 ease-out focus:outline-none focus:ring-2 focus:ring-acencia-orange focus:ring-offset-2"
                   aria-label="LinkedIn"
                 >
                   <svg
