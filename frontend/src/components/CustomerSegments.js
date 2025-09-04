@@ -42,35 +42,35 @@ const CustomerSegments = () => {
           {segments.map((segment, index) => (
             <div 
               key={index} 
-              className="md:col-span-4 bg-acencia-blue border border-acencia-blue-light rounded-lg p-8 hover:border-acencia-orange hover:shadow-sm transition-all duration-150 ease-out group"
+              className="md:col-span-4 bg-white border border-gray-200 rounded-lg p-8 hover:border-acencia-orange hover:shadow-xl hover:-translate-y-2 transition-all duration-300 ease-out group transform"
             >
               {/* ACENCIA Icon Design */}
-              <div className="w-14 h-14 bg-gradient-to-br from-acencia-orange to-acencia-orange-light rounded-xl flex items-center justify-center mb-6 group-hover:from-acencia-orange-light group-hover:to-acencia-orange transition-all duration-150">
-                <div className="text-white group-hover:text-white transition-colors duration-150">
+              <div className="w-14 h-14 bg-gradient-to-br from-acencia to-acencia-blue rounded-xl flex items-center justify-center mb-6 group-hover:from-acencia-orange group-hover:to-acencia-orange-light transition-all duration-300 shadow-md group-hover:scale-110 transform">
+                <div className="text-white group-hover:text-white transition-colors duration-300">
                   {segment.icon}
                 </div>
               </div>
               
               {/* ACENCIA Content Typography */}
               <div className="mb-8">
-                <h3 className="text-2xl font-heading font-semibold text-white mb-2 tracking-tight">
+                <h3 className="text-2xl font-heading font-semibold text-acencia mb-2 tracking-tight group-hover:text-acencia-orange transition-colors duration-300">
                   {segment.title}
                 </h3>
-                <p className="text-sm text-acencia-blue-light font-medium mb-4 tracking-wide uppercase">
+                <p className="text-sm text-gray-500 font-medium mb-4 tracking-wide uppercase group-hover:text-acencia transition-colors duration-300">
                   {segment.subtitle}
                 </p>
-                <p className="text-white leading-relaxed font-normal text-base">
+                <p className="text-acencia leading-relaxed font-normal text-base group-hover:text-gray-700 transition-colors duration-300">
                   {segment.description}
                 </p>
               </div>
 
               {/* ACENCIA Button */}
               <button 
-                className="w-full bg-acencia-orange border border-acencia-orange hover:border-acencia-orange-light text-white py-3 px-4 rounded-lg font-medium transition-all duration-150 ease-out flex items-center justify-center space-x-2 hover:bg-acencia-orange-light focus:outline-none focus:ring-2 focus:ring-acencia-orange focus:ring-offset-2"
+                className="w-full bg-acencia-orange border border-acencia-orange hover:bg-acencia-orange-light hover:border-acencia-orange-light text-white py-3 px-4 rounded-lg font-medium transition-all duration-300 ease-out flex items-center justify-center space-x-2 hover:shadow-lg transform hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-acencia-orange focus:ring-offset-2 group"
                 onClick={() => window.open('https://outlook.office365.com/owa/calendar/ACENCIAde@acencia.de/bookings/', '_blank')}
               >
                 <span>Beratung vereinbaren</span>
-                <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform duration-150" />
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform duration-300" />
               </button>
             </div>
           ))}
