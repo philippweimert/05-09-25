@@ -63,8 +63,8 @@ const Homepage = () => {
               <div className="lg:col-span-7">
                 {/* Main Headline - Apple Style */}
                 <h1 className="text-4xl lg:text-5xl xl:text-6xl font-heading font-semibold text-white mb-6 leading-tight tracking-tight">
-                  <span className="text-acencia-orange">Digital.</span> Einfach.{" "}
-                  <span className="text-acencia-orange">Modern.</span>
+                  <span style={{color: '#fa9939'}}>Digital.</span> Einfach.{" "}
+                  <span style={{color: '#fa9939'}}>Modern.</span>
                 </h1>
 
                 {/* Subtitle - Professional */}
