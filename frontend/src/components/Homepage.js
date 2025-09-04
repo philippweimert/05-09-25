@@ -150,25 +150,25 @@ const Homepage = () => {
                 </div>
 
                 {/* Professional Onboarding Card */}
-                <div className="bg-green-50 border border-green-200 rounded-lg p-4">
+                <div className="bg-acencia-orange border border-acencia-orange-light rounded-lg p-4">
                   <div className="flex items-center justify-between">
                     <div className="flex items-center space-x-3">
-                      <div className="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center">
-                        <CheckCircle className="w-4 h-4 text-green-600" />
+                      <div className="w-8 h-8 bg-white rounded-full flex items-center justify-center">
+                        <CheckCircle className="w-4 h-4 text-acencia-orange" />
                       </div>
                       
                       <div>
-                        <h3 className="text-base font-semibold text-gray-900">
-                          <span className="text-green-600">0,00 €</span> Onboarding
+                        <h3 className="text-base font-heading font-semibold text-white">
+                          <span className="text-white">0,00 €</span> Onboarding
                         </h3>
-                        <p className="text-sm text-gray-600">
+                        <p className="text-sm text-acencia-orange-light">
                           Bis zum <span className="font-medium">01.01.2027</span>
                         </p>
                       </div>
                     </div>
                     
                     <div className="text-right">
-                      <p className="text-xs text-gray-500 uppercase tracking-wide font-medium">
+                      <p className="text-xs text-acencia-orange-light uppercase tracking-wide font-medium">
                         Kostenfrei
                       </p>
                     </div>
