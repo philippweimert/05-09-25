@@ -113,7 +113,7 @@ const GoogleReviews = () => {
                     </div>
                     <div>
                       <h4 className="font-semibold text-acencia text-base group-hover:text-acencia-orange transition-colors duration-300">{review.name}</h4>
-                      <p className="text-gray-500 text-sm">{review.date}</p>
+                      <p className="text-acencia-blue text-sm">{review.date}</p>
                     </div>
                   </div>
                   <img 
@@ -134,7 +134,7 @@ const GoogleReviews = () => {
                 </div>
 
                 {/* Review Text */}
-                <p className="text-acencia text-base leading-relaxed font-normal group-hover:text-gray-700 transition-colors duration-300">
+                <p className="text-acencia text-base leading-relaxed font-normal group-hover:text-acencia-blue transition-colors duration-300">
                   {review.text}
                 </p>
               </div>
