@@ -32,7 +32,17 @@ body {
 /* Überschriften mit Tenor Sans */
 h1, h2, h3, h4, h5, h6, .heading {
     font-family: 'Tenor Sans', 'Open Sans', system-ui, sans-serif !important;
-    color: #ffffff !important;
+    color: #ffffff;
+}
+
+/* Spezielle Orange-Klasse für wichtige Wörter */
+.text-orange-important {
+    color: #fa9939 !important;
+}
+
+/* Spezielle Blau-Klasse für bessere Lesbarkeit */
+.text-blue-readable {
+    color: #001f3c !important;
 }
 
 /* Fließtext und UI mit Open Sans */
