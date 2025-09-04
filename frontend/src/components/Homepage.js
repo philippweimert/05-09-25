@@ -95,17 +95,17 @@ const Homepage = () => {
                 <div className="flex flex-col sm:flex-row gap-4">
                   <button 
                     onClick={() => window.open('https://outlook.office365.com/owa/calendar/ACENCIAde@acencia.de/bookings/', '_blank')}
-                    className="bg-acencia-orange hover:bg-acencia-orange-light text-white px-6 py-3 rounded-lg font-medium text-base transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-acencia-orange focus:ring-offset-2 flex items-center justify-center space-x-2"
+                    className="bg-acencia-orange hover:bg-acencia-orange-light text-white px-6 py-3 rounded-lg font-medium text-base transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-acencia-orange focus:ring-offset-2 flex items-center justify-center space-x-2 hover:shadow-lg hover:-translate-y-0.5 transform"
                   >
                     <span>Jetzt kostenfrei starten</span>
-                    <ArrowRight className="w-4 h-4" />
+                    <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
                   </button>
                   
                   <Link 
                     to="/die-bav?autoplay=true"
-                    className="border border-acencia-blue hover:border-acencia-orange text-acencia-blue-light hover:text-acencia-orange px-6 py-3 rounded-lg font-medium text-base transition-colors duration-200 flex items-center justify-center space-x-2"
+                    className="border border-acencia-blue hover:border-acencia-orange hover:bg-white text-acencia-blue-light hover:text-acencia-orange px-6 py-3 rounded-lg font-medium text-base transition-all duration-300 flex items-center justify-center space-x-2 hover:shadow-lg hover:-translate-y-0.5 transform group"
                   >
-                    <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                    <svg className="w-4 h-4 transition-colors duration-300" fill="currentColor" viewBox="0 0 24 24">
                       <path d="M8 5v14l11-7z"/>
                     </svg>
                     <span>Video ansehen</span>
