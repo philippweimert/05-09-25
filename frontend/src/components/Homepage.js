@@ -77,9 +77,9 @@ const Homepage = () => {
               {/* Left Content - Hero Text */}
               <div className="lg:col-span-7">
                 {/* Main Headline - Apple Style */}  
-                <h1 className="text-4xl lg:text-5xl xl:text-6xl font-heading font-semibold mb-6 leading-tight tracking-tight" style={{color: '#ffffff !important'}}>
-                  <span style={{color: '#fa9939 !important', fontWeight: 'bold !important'}}>Digital.</span> Einfach.{" "}
-                  <span style={{color: '#fa9939 !important', fontWeight: 'bold !important'}}>Modern.</span>
+                <h1 className="text-4xl lg:text-5xl xl:text-6xl font-heading font-semibold mb-6 leading-tight tracking-tight" style={{color: '#ffffff'}}>
+                  <span className="text-orange-important">Digital.</span> Einfach.{" "}
+                  <span className="text-orange-important">Modern.</span>
                 </h1>
 
                 {/* Subtitle - Professional */}
