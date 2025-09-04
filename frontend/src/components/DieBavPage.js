@@ -44,6 +44,9 @@ const DieBavPage = () => {
       {/* Hero Section */}
       <section className="bg-acencia py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-6 md:px-8">
+          <div style={{background: '#00ff00', padding: '10px', textAlign: 'center', margin: '10px 0'}}>
+            <strong style={{color: '#000000'}}>✅ DieBavPage NEUE VERSION GELADEN ✅</strong>
+          </div>
           <div className="text-center mb-16">
             <h1 className="text-5xl md:text-6xl font-heading font-semibold text-white mb-6 leading-tight tracking-tight">
               Die <span className="text-orange-important">bAV</span>
