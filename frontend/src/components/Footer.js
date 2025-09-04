@@ -116,16 +116,16 @@ const Footer = () => {
         </div>
 
         {/* Apple-like Bottom Section */}
-        <div className="border-t border-gray-200 mt-12 pt-8 flex flex-col md:flex-row justify-between items-start md:items-center space-y-4 md:space-y-0">
-          <div className="text-sm text-gray-500 font-normal">
+        <div className="border-t border-acencia-blue mt-12 pt-8 flex flex-col md:flex-row justify-between items-start md:items-center space-y-4 md:space-y-0">
+          <div className="text-sm text-acencia-blue-light font-normal">
             © 2025 ACENCIA GmbH. Alle Rechte vorbehalten.
           </div>
 
           <div className="flex flex-col md:flex-row md:space-x-8 space-y-2 md:space-y-0">
-            <Link to="/datenschutz" className="text-sm text-gray-500 hover:text-orange-600 transition-colors duration-150 font-normal">
+            <Link to="/datenschutz" className="text-sm text-acencia-blue-light hover:text-acencia-orange transition-colors duration-150 font-normal">
               Datenschutzerklärung
             </Link>
-            <Link to="/impressum" className="text-sm text-gray-500 hover:text-orange-600 transition-colors duration-150 font-normal">
+            <Link to="/impressum" className="text-sm text-acencia-blue-light hover:text-acencia-orange transition-colors duration-150 font-normal">
               Impressum
             </Link>
           </div>
