@@ -150,7 +150,7 @@ const Homepage = () => {
                 </div>
 
                 {/* Professional Onboarding Card - Softer Green Theme */}
-                <div className="bg-gradient-to-r from-green-400 to-green-500 border border-green-300 rounded-lg p-4 shadow-md hover:shadow-lg hover:from-green-500 hover:to-green-600 transition-all duration-300 hover:-translate-y-1">
+                <div style={{background: 'linear-gradient(to right, #10b981, #059669)', border: '2px solid #00ff00', borderRadius: '8px', padding: '16px', boxShadow: '0 10px 25px rgba(16, 185, 129, 0.3)', transform: 'scale(1.1)'}}>
                   <div className="flex items-center justify-between">
                     <div className="flex items-center space-x-3">
                       <div className="w-8 h-8 bg-white rounded-full flex items-center justify-center shadow-sm">
