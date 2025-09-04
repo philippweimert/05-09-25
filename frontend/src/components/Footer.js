@@ -64,12 +64,12 @@ const Footer = () => {
             </div>
             
             <div className="space-y-4">
-              <p className="text-gray-600 text-base leading-relaxed font-normal max-w-lg">
+              <p className="text-white text-base leading-relaxed font-normal max-w-lg">
                 Über 30 Jahren Erfahrung in der betrieblichen Altersvorsorge.<br />
                 einfach und digital.
               </p>
-              <div className="text-sm text-gray-500 space-y-1">
-                <p className="font-medium text-gray-700">ACENCIA GmbH</p>
+              <div className="text-sm text-acencia-blue-light space-y-1">
+                <p className="font-medium text-white">ACENCIA GmbH</p>
                 <p>Hackenheim, Deutschland</p>
                 <p>Geschäftsführer: Uwe Weimert</p>
               </div>
