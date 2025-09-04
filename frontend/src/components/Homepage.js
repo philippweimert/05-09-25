@@ -150,11 +150,11 @@ const Homepage = () => {
                 </div>
 
                 {/* Professional Onboarding Card - Softer Green Theme */}
-                <div style={{background: 'linear-gradient(to right, #10b981, #059669)', border: '2px solid #00ff00', borderRadius: '8px', padding: '16px', boxShadow: '0 10px 25px rgba(16, 185, 129, 0.3)', transform: 'scale(1.1)'}}>
+                <div style={{background: 'linear-gradient(to right, #22c55e, #16a34a)', border: '1px solid #15803d', borderRadius: '8px', padding: '16px', boxShadow: '0 4px 12px rgba(34, 197, 94, 0.3)'}} className="hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
                   <div className="flex items-center justify-between">
                     <div className="flex items-center space-x-3">
                       <div className="w-8 h-8 bg-white rounded-full flex items-center justify-center shadow-sm">
-                        <CheckCircle className="w-4 h-4 text-green-500" />
+                        <CheckCircle className="w-4 h-4 text-green-600" />
                       </div>
                       
                       <div>
