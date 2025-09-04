@@ -78,15 +78,15 @@ const Footer = () => {
 
           {/* Navigation */}
           <div className="md:col-span-2">
-            <h3 className="text-base font-semibold mb-6 text-gray-900">Navigation</h3>
+            <h3 className="text-base font-heading font-semibold mb-6 text-white">Navigation</h3>
             <ul className="space-y-3">
               <li>
-                <Link to="/ueber-uns" className="text-gray-600 hover:text-orange-600 transition-colors duration-150 text-sm font-normal">
+                <Link to="/ueber-uns" className="text-acencia-blue-light hover:text-acencia-orange transition-colors duration-150 text-sm font-normal">
                   Über uns
                 </Link>
               </li>
               <li>
-                <Link to="/kontakt" className="text-gray-600 hover:text-orange-600 transition-colors duration-150 text-sm font-normal">
+                <Link to="/kontakt" className="text-acencia-blue-light hover:text-acencia-orange transition-colors duration-150 text-sm font-normal">
                   Kontakt
                 </Link>
               </li>
@@ -95,7 +95,7 @@ const Footer = () => {
                   href="https://outlook.office365.com/owa/calendar/ACENCIAde@acencia.de/bookings/" 
                   target="_blank" 
                   rel="noopener noreferrer"
-                  className="text-gray-600 hover:text-orange-600 transition-colors duration-150 text-sm font-normal"
+                  className="text-acencia-blue-light hover:text-acencia-orange transition-colors duration-150 text-sm font-normal"
                 >
                   Termin vereinbaren
                 </a>
