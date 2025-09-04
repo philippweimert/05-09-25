@@ -165,7 +165,7 @@ const Header = () => {
           {/* Primary CTA - Professional */}
           <div className="flex items-center space-x-4">
             <button 
-              className="bg-orange-500 hover:bg-orange-600 text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:ring-offset-2"
+              className="bg-acencia-orange hover:bg-acencia-orange-light text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-acencia-orange focus:ring-offset-2"
               onClick={() => window.open('https://www.smartcloudservices.de/acencia/login/login.do', '_blank')}
             >
               Login Portal
@@ -176,7 +176,7 @@ const Header = () => {
           <div className="md:hidden">
             <button
               onClick={() => setIsMenuOpen(!isMenuOpen)}
-              className="text-gray-700 hover:text-gray-900 p-2 transition-colors duration-200"
+              className="text-white hover:text-acencia-orange p-2 transition-colors duration-200"
             >
               {isMenuOpen ? <X size={20} /> : <Menu size={20} />}
             </button>
