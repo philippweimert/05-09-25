@@ -20,7 +20,7 @@ const Header = () => {
   }, []);
 
   return (
-    <header className="sticky top-0 w-full z-50 bg-white border-b border-gray-200 transition-all duration-200">
+    <header className="sticky top-0 w-full z-50 bg-acencia border-b border-acencia-blue transition-all duration-200">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo - Clean & Professional */}
