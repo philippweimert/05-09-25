@@ -112,8 +112,8 @@ const GoogleReviews = () => {
                       {review.initials}
                     </div>
                     <div>
-                      <h4 style={{color: '#001f3c', fontWeight: '600'}} className="text-base group-hover:text-acencia-orange transition-colors duration-300">{review.name}</h4>
-                      <p style={{color: '#88a9c3'}} className="text-sm">{review.date}</p>
+                      <h4 className="text-blue-readable font-semibold text-base group-hover:text-acencia-orange transition-colors duration-300">{review.name}</h4>
+                      <p className="text-blue-readable text-sm opacity-70">{review.date}</p>
                     </div>
                   </div>
                   <img 
@@ -134,7 +134,7 @@ const GoogleReviews = () => {
                 </div>
 
                 {/* Review Text */}
-                <p style={{color: '#001f3c', lineHeight: '1.6'}} className="text-base font-normal group-hover:text-acencia-blue transition-colors duration-300">
+                <p className="text-blue-readable text-base leading-relaxed font-normal group-hover:text-acencia-blue transition-colors duration-300">
                   {review.text}
                 </p>
               </div>
