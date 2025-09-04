@@ -53,13 +53,13 @@ const CustomerSegments = () => {
               
               {/* ACENCIA Content Typography */}
               <div className="mb-8">
-                <h3 style={{color: '#001f3c', fontWeight: '600'}} className="text-2xl font-heading tracking-tight group-hover:text-acencia-orange transition-colors duration-300">
+                <h3 className="text-blue-readable text-2xl font-heading font-semibold tracking-tight group-hover:text-acencia-orange transition-colors duration-300">
                   {segment.title}
                 </h3>
-                <p style={{color: '#88a9c3', fontSize: '14px'}} className="font-medium mb-4 tracking-wide uppercase group-hover:text-acencia transition-colors duration-300">
+                <p className="text-blue-readable text-sm font-medium mb-4 tracking-wide uppercase opacity-70 group-hover:text-acencia transition-colors duration-300">
                   {segment.subtitle}
                 </p>
-                <p style={{color: '#001f3c', lineHeight: '1.6'}} className="font-normal text-base group-hover:text-acencia-blue transition-colors duration-300">
+                <p className="text-blue-readable leading-relaxed font-normal text-base group-hover:text-acencia-blue transition-colors duration-300">
                   {segment.description}
                 </p>
               </div>
