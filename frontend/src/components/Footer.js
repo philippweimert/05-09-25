@@ -105,8 +105,8 @@ const Footer = () => {
 
           {/* Services */}
           <div className="md:col-span-3">
-            <h3 className="text-base font-semibold mb-6 text-gray-900">Services</h3>
-            <ul className="space-y-3 text-gray-600">
+            <h3 className="text-base font-heading font-semibold mb-6 text-white">Services</h3>
+            <ul className="space-y-3 text-acencia-blue-light">
               <li className="text-sm font-normal">Rechtliche Prüfung & Einrichtung</li>
               <li className="text-sm font-normal">Digitale bAV-Verwaltung</li>
               <li className="text-sm font-normal">Mitarbeiterkommunikation</li>
