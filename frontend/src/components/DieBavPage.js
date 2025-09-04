@@ -50,32 +50,50 @@ const DieBavPage = () => {
               {/* Left Content - Hero Text */}
               <div className="lg:col-span-7">
                 <h1 className="text-4xl lg:text-5xl xl:text-6xl font-heading font-semibold text-white mb-6 leading-tight tracking-tight">
-                  Wir machen <span className="text-orange-important">bAV</span> einfach
+                  Wir machen <span className="text-orange-important">bAV</span> einfach!
                 </h1>
 
                 <p className="text-xl text-acencia-blue-light mb-8 max-w-2xl leading-relaxed">
-                  Entlasten Sie Ihr HR-Team und bieten Sie Ihren Mitarbeitern eine attraktive Zusatzleistung.
+                  Entlasten Sie Ihr HR-Team mit unserer vollautomatisierten, digitalen All-in-One-Plattform für die betriebliche Altersvorsorge.
                 </p>
 
-                {/* Professional CTA Buttons */}
-                <div className="flex flex-col sm:flex-row gap-4">
+                {/* Clean Benefits List */}
+                <div className="space-y-4 mb-10">
+                  <div className="flex items-center space-x-3">
+                    <div className="w-6 h-6 bg-acencia-orange rounded-full flex items-center justify-center flex-shrink-0">
+                      <CheckCircle className="w-4 h-4 text-white" />
+                    </div>
+                    <span className="text-white font-medium">
+                      100% digitale Verwaltung
+                    </span>
+                  </div>
+                  <div className="flex items-center space-x-3">
+                    <div className="w-6 h-6 bg-acencia-orange rounded-full flex items-center justify-center flex-shrink-0">
+                      <CheckCircle className="w-4 h-4 text-white" />
+                    </div>
+                    <span className="text-white font-medium">
+                      Vollautomatisierte Prozesse
+                    </span>
+                  </div>
+                  <div className="flex items-center space-x-3">
+                    <div className="w-6 h-6 bg-acencia-orange rounded-full flex items-center justify-center flex-shrink-0">
+                      <CheckCircle className="w-4 h-4 text-white" />
+                    </div>
+                    <span className="text-white font-medium">
+                      DSGVO-konform & rechtssicher
+                    </span>
+                  </div>
+                </div>
+
+                {/* Professional CTA Button */}
+                <div>
                   <button 
                     onClick={() => window.open('https://outlook.office365.com/owa/calendar/ACENCIAde@acencia.de/bookings/', '_blank')}
                     className="bg-acencia-orange hover:bg-acencia-orange-light text-white px-6 py-3 rounded-lg font-medium text-base transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-acencia-orange focus:ring-offset-2 flex items-center justify-center space-x-2 hover:shadow-lg hover:-translate-y-0.5 transform"
                   >
-                    <span>Jetzt kostenfrei starten</span>
+                    <span>Jetzt starten</span>
                     <ArrowRight className="w-4 h-4" />
                   </button>
-                  
-                  <Link 
-                    to="/die-bav?autoplay=true"
-                    className="border border-acencia-blue hover:border-acencia-orange hover:bg-white text-acencia-blue-light hover:text-acencia-orange px-6 py-3 rounded-lg font-medium text-base transition-all duration-300 flex items-center justify-center space-x-2 hover:shadow-lg hover:-translate-y-0.5 transform group"
-                  >
-                    <svg className="w-4 h-4 transition-colors duration-300" fill="currentColor" viewBox="0 0 24 24">
-                      <path d="M8 5v14l11-7z"/>
-                    </svg>
-                    <span>Video ansehen</span>
-                  </Link>
                 </div>
               </div>
 
