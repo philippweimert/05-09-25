@@ -49,8 +49,9 @@ const DieBavPage = () => {
               
               {/* Left Content - Hero Text */}
               <div className="lg:col-span-7">
-                <h1 className="text-4xl lg:text-5xl xl:text-6xl font-heading font-semibold text-white mb-6 leading-tight tracking-tight">
-                  Wir machen <span className="text-orange-important">bAV</span> einfach!
+                <h1 className="text-4xl lg:text-5xl xl:text-6xl font-heading font-semibold text-white mb-6 leading-tight tracking-tight text-left">
+                  Wir machen <span className="text-orange-important">bAV</span><br />
+                  <span className="text-orange-important">einfach!</span>
                 </h1>
 
                 <p className="text-xl text-acencia-blue-light mb-8 max-w-2xl leading-relaxed">
