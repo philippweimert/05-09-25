@@ -11,10 +11,10 @@ const Footer = () => {
           <div className="md:col-span-7">
             <div className="flex flex-col md:flex-row md:items-start md:justify-between mb-8">
               <Link to="/" className="block mb-6 md:mb-0">
-                <div className="text-2xl font-semibold text-gray-900 tracking-tight">
+                <div className="text-2xl font-heading font-semibold text-white tracking-tight">
                   ACENCIA
                 </div>
-                <div className="text-sm text-gray-500 font-medium tracking-wider uppercase mt-1">
+                <div className="text-sm text-acencia-blue-light font-medium tracking-wider uppercase mt-1">
                   Wir machen bAV einfach
                 </div>
               </Link>
