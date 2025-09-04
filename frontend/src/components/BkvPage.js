@@ -1,226 +1,278 @@
-import React, { useEffect, useState } from "react";
-import { Link, useLocation } from "react-router-dom";
+import React from "react";
+import { Link } from "react-router-dom";
 import Header from "./Header";
 import Footer from "./Footer";
-import { Button } from "./ui/button";
-import { Shield, Users, TrendingUp, ArrowRight, Building2, Heart, CheckCircle, Play } from "lucide-react";
+import { ArrowRight, CheckCircle, Heart, Shield, Clock, Users, Building, TrendingUp, Star } from "lucide-react";
 
 const BkvPage = () => {
-  const location = useLocation();
-  
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [location]);
-
-  const moreInfoBoxes = [
+  const benefits = [
     {
-      title: "Für Unternehmen",
-      description: "Entdecken Sie die Vorteile der betrieblichen Krankenversicherung als Mitarbeiterbenefit und Wettbewerbsvorteil.",
-      icon: <Building2 className="w-6 h-6" />,
-      link: "/bkv/x"
+      icon: <Heart className="w-5 h-5" />,
+      title: "Gesundheitsvorsorge",
+      description: "Umfassende Krankenversicherungsleistungen für Ihre Mitarbeiter"
+    },
+    {
+      icon: <Shield className="w-5 h-5" />,
+      title: "Rechtssicherheit",
+      description: "100% konforme Umsetzung aller gesetzlichen Bestimmungen"
+    },
+    {
+      icon: <Clock className="w-5 h-5" />,
+      title: "Schnelle Abwicklung",
+      description: "Digitale Prozesse für maximale Effizienz"
+    },
+    {
+      icon: <Users className="w-5 h-5" />,
+      title: "Mitarbeiterbindung",
+      description: "Attraktive Zusatzleistung zur Personalgewinnung"
+    }
+  ];
+
+  const features = [
+    "Digitale Antragstellung",
+    "Automatische Beitragsverwaltung",
+    "Online-Portal für Mitarbeiter",
+    "Umfassende Beratung",
+    "Individuelle Tarifgestaltung",
+    "24/7 Kundenservice"
+  ];
+
+  const coverageOptions = [
+    {
+      title: "Basis-Schutz",
+      features: ["Ambulante Behandlung", "Zahnvorsorge", "Sehhilfen", "Heilpraktiker"]
+    },
+    {
+      title: "Komfort-Schutz", 
+      features: ["Basis-Schutz +", "Stationäre Behandlung", "Chefarztbehandlung", "Einzelzimmer"]
+    },
+    {
+      title: "Premium-Schutz",
+      features: ["Komfort-Schutz +", "Auslandsschutz", "Vorsorgeuntersuchungen", "Alternative Heilmethoden"]
     }
   ];
 
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-acencia">
       <Header />
       
-      {/* Hero Section - Same structure as bAV page */}
-      <section className="bg-white py-16 md:py-24">
+      {/* Hero Section */}
+      <section className="bg-acencia py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-6 md:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-            
-            {/* Left Column - 7/12 */}
-            <div className="lg:col-span-7">
-              <h1 className="text-5xl md:text-6xl font-semibold text-gray-900 mb-6 leading-tight tracking-tight">
-                Wir machen <span className="text-orange-600">bKV einfach!</span>
-              </h1>
-              
-              <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-                Gesundheitsvorsorge als Mitarbeiterbenefit - Attraktive Zusatzleistungen für Ihre Belegschaft
-              </p>
-
-              {/* Benefits List */}
-              <ul className="space-y-4 mb-8">
-                <li className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-orange-600 rounded-full mt-2.5 flex-shrink-0"></div>
-                  <span className="text-gray-700 text-base">Steuerfreie Zusatzleistungen</span>
-                </li>
-                <li className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-orange-600 rounded-full mt-2.5 flex-shrink-0"></div>
-                  <span className="text-gray-700 text-base">Erhöhte Mitarbeiterzufriedenheit</span>
-                </li>
-                <li className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-orange-600 rounded-full mt-2.5 flex-shrink-0"></div>
-                  <span className="text-gray-700 text-base">Wettbewerbsvorteil bei der Talentgewinnung</span>
-                </li>
-              </ul>
-
-              {/* CTA Button */}
-              <div className="mb-8">
-                <Button 
-                  className="bg-orange-600 hover:bg-orange-700 text-white px-6 py-3 rounded-lg font-medium transition-colors duration-150 flex items-center justify-center space-x-2"
-                  onClick={() => window.open('https://outlook.office365.com/owa/calendar/ACENCIAde@acencia.de/bookings/', '_blank')}
-                >
-                  <span>Jetzt informieren</span>
-                  <ArrowRight className="w-4 h-4" />
-                </Button>
-              </div>
-
-              <p className="text-sm text-gray-500">
-                Informationen aus dem Geschäftsbetrieb gemäß §93 HGB
-              </p>
-            </div>
-
-            {/* Right Column - 5/12 */}
-            <div className="lg:col-span-5">
-              {/* Info Placeholder */}
-              <div className="bg-gray-100 rounded-lg p-8 mb-8 text-center">
-                <div className="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Heart className="w-8 h-8 text-orange-600" />
-                </div>
-                <h3 className="text-gray-900 font-medium text-base mb-2">Betriebliche Krankenversicherung</h3>
-                <p className="text-gray-600 text-sm">Gesundheitsvorsorge für Ihre Mitarbeiter</p>
-              </div>
-
-              {/* Onboarding Card */}
-              <div className="bg-green-50 border border-green-200 rounded-lg p-6">
-                <div className="flex items-center space-x-2 mb-2">
-                  <CheckCircle className="w-4 h-4 text-green-600" />
-                  <span className="text-green-800 font-medium text-sm">Kostenlose Beratung</span>
-                </div>
-                <p className="text-green-700 text-sm">Unverbindliche Erstberatung</p>
-                <Button className="w-full mt-4 bg-white border border-green-300 text-green-800 hover:bg-green-50 text-sm py-2">
-                  KOSTENFREI
-                </Button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Info Section */}
-      <section className="bg-gray-50 py-16 md:py-20">
-        <div className="max-w-[1200px] mx-auto px-6 md:px-8">
-          <div className="bg-white rounded-lg p-8 border border-gray-200">
-            <div className="flex items-center mb-6">
-              <div className="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mr-4">
-                <Heart className="w-6 h-6 text-orange-600" />
-              </div>
-              <h2 className="text-3xl font-semibold text-gray-900 tracking-tight">
-                Was ist betriebliche Krankenversicherung?
-              </h2>
-            </div>
-            
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-              <div>
-                <p className="text-gray-700 leading-relaxed">
-                  Die betriebliche Krankenversicherung (bKV) ist eine Zusatzversicherung, die Arbeitgeber für ihre Mitarbeiter abschließen können. 
-                  Sie ergänzt die gesetzliche Krankenversicherung um attraktive Mehrleistungen.
-                </p>
-              </div>
-              <div>
-                <p className="text-gray-700 leading-relaxed">
-                  Als steuerfreier Sachbezug bis 50 Euro monatlich bietet die bKV sowohl für Arbeitgeber als auch Arbeitnehmer 
-                  erhebliche Vorteile bei der Mitarbeiterbindung und Gesundheitsvorsorge.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Coming Soon Section */}
-      <section className="bg-white py-16 md:py-20">
-        <div className="max-w-[1200px] mx-auto px-6 md:px-8">
-          <div className="text-center mb-12">
-            <div className="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6">
-              <Shield className="w-8 h-8 text-orange-600" />
-            </div>
-            <h2 className="text-3xl font-semibold text-gray-900 mb-4 tracking-tight">
-              Inhalte folgen in Kürze
-            </h2>
-            <p className="text-gray-600 mb-8 max-w-2xl mx-auto">
-              Diese Seite wird mit umfassenden Informationen zur betrieblichen Krankenversicherung gefüllt.
+          <div className="text-center mb-16">
+            <h1 className="text-5xl md:text-6xl font-heading font-semibold text-white mb-6 leading-tight tracking-tight">
+              Die <span className="text-orange-important">bKV</span>
+            </h1>
+            <p className="text-xl text-acencia-blue-light mb-4 leading-relaxed">
+              Betriebliche Krankenversicherung - Gesundheit als Benefit
             </p>
-            
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-3xl mx-auto">
-              <div className="bg-gray-50 rounded-lg p-6 border border-gray-200">
-                <h3 className="text-gray-900 font-semibold mb-2">Für Arbeitgeber</h3>
-                <p className="text-gray-600 text-sm">Vorteile und Möglichkeiten der bKV</p>
-              </div>
-              <div className="bg-gray-50 rounded-lg p-6 border border-gray-200">
-                <h3 className="text-gray-900 font-semibold mb-2">Für Arbeitnehmer</h3>
-                <p className="text-gray-600 text-sm">Leistungen und Benefits</p>
-              </div>
-              <div className="bg-gray-50 rounded-lg p-6 border border-gray-200">
-                <h3 className="text-gray-900 font-semibold mb-2">Beratung</h3>
-                <p className="text-gray-600 text-sm">Individuelle Lösungen</p>
-              </div>
-            </div>
+            <p className="text-base text-white max-w-3xl mx-auto leading-relaxed">
+              Bieten Sie Ihren Mitarbeitern erstklassige Gesundheitsleistungen und stärken Sie 
+              gleichzeitig Ihre Arbeitgeberattraktivität. Unsere bKV-Lösungen sind flexibel und digital.
+            </p>
           </div>
         </div>
       </section>
 
-      {/* More Info Section */}
-      <section className="bg-gray-50 py-16 md:py-20">
+      {/* Benefits Section */}
+      <section className="bg-acencia py-16 md:py-20">
         <div className="max-w-[1200px] mx-auto px-6 md:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-semibold text-gray-900 mb-4 tracking-tight">
-              Mehr erfahren
+            <h2 className="text-3xl font-heading font-semibold text-white mb-4 tracking-tight">
+              Warum betriebliche Krankenversicherung?
             </h2>
+            <p className="text-acencia-blue-light max-w-2xl mx-auto">
+              Die Vorteile einer modernen bKV für Unternehmen und Mitarbeiter
+            </p>
+          </div>
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {benefits.map((benefit, index) => (
+              <div 
+                key={index}
+                className="bg-white rounded-lg p-6 border border-gray-200 hover:border-acencia-orange hover:shadow-xl hover:-translate-y-2 transition-all duration-300 transform group"
+              >
+                <div className="flex items-start space-x-4">
+                  <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-acencia to-acencia-blue rounded-lg flex items-center justify-center group-hover:from-acencia-orange group-hover:to-acencia-orange-light transition-all duration-300">
+                    <div className="text-white">
+                      {benefit.icon}
+                    </div>
+                  </div>
+                  <div className="flex-1">
+                    <h3 className="text-blue-readable text-lg font-heading font-semibold mb-2 group-hover:text-acencia-orange transition-colors duration-300">
+                      {benefit.title}
+                    </h3>
+                    <p className="text-blue-readable leading-relaxed text-sm group-hover:text-acencia-blue transition-colors duration-300">
+                      {benefit.description}
+                    </p>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Coverage Options */}
+      <section className="bg-acencia py-16 md:py-20">
+        <div className="max-w-[1200px] mx-auto px-6 md:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-heading font-semibold text-white mb-4 tracking-tight">
+              Unsere bKV-Pakete
+            </h2>
+            <p className="text-acencia-blue-light max-w-2xl mx-auto">
+              Wählen Sie das passende Leistungspaket für Ihr Unternehmen
+            </p>
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {moreInfoBoxes.map((box, index) => (
-              <Link 
+            {coverageOptions.map((option, index) => (
+              <div 
                 key={index}
-                to={box.link}
-                className="group block"
+                className="bg-white rounded-lg p-6 border border-gray-200 hover:border-acencia-orange hover:shadow-xl hover:-translate-y-2 transition-all duration-300 transform group"
               >
-                <div className="bg-white rounded-lg p-6 border border-gray-200 hover:border-gray-300 transition-all duration-150 h-full">
-                  <div className="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mb-4 group-hover:bg-orange-200 transition-all duration-150">
-                    <div className="text-orange-600 group-hover:text-orange-700 transition-colors duration-150">
-                      {box.icon}
-                    </div>
-                  </div>
-                  
-                  <h3 className="text-lg font-semibold text-gray-900 mb-2 group-hover:text-orange-600 transition-colors duration-150">
-                    {box.title}
+                <div className="text-center mb-6">
+                  <h3 className="text-blue-readable text-xl font-heading font-semibold mb-2 group-hover:text-acencia-orange transition-colors duration-300">
+                    {option.title}
                   </h3>
-                  
-                  <p className="text-gray-600 leading-relaxed mb-4 text-sm">
-                    {box.description}
-                  </p>
-                  
-                  <div className="flex items-center text-orange-600 group-hover:text-orange-700 transition-colors duration-150">
-                    <span className="text-sm font-medium">Mehr erfahren</span>
-                    <ArrowRight className="w-4 h-4 ml-1 group-hover:translate-x-0.5 transition-transform duration-150" />
+                </div>
+                
+                <ul className="space-y-3">
+                  {option.features.map((feature, featureIndex) => (
+                    <li key={featureIndex} className="flex items-center space-x-3">
+                      <CheckCircle className="w-4 h-4 text-acencia-orange flex-shrink-0" />
+                      <span className="text-blue-readable text-sm group-hover:text-acencia-blue transition-colors duration-300">
+                        {feature}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+                
+                <div className="mt-6 pt-6 border-t border-gray-200">
+                  <button 
+                    onClick={() => window.open('https://outlook.office365.com/owa/calendar/ACENCIAde@acencia.de/bookings/', '_blank')}
+                    className="w-full bg-acencia-orange hover:bg-acencia-orange-light text-white py-3 px-4 rounded-lg font-medium transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5 transform"
+                  >
+                    Beratung vereinbaren
+                  </button>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Features Section */}
+      <section className="bg-acencia py-16 md:py-20">
+        <div className="max-w-[1200px] mx-auto px-6 md:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            
+            {/* Left Content */}
+            <div>
+              <h2 className="text-3xl font-heading font-semibold text-white mb-6 tracking-tight">
+                Digitale bKV-Verwaltung
+              </h2>
+              <p className="text-acencia-blue-light mb-8 leading-relaxed">
+                Unsere digitale Plattform macht die Verwaltung Ihrer betrieblichen Krankenversicherung 
+                so einfach wie nie zuvor. Alles online, alles automatisiert.
+              </p>
+              
+              <div className="space-y-3 mb-8">
+                {features.map((feature, index) => (
+                  <div key={index} className="flex items-center space-x-3">
+                    <div className="w-5 h-5 bg-acencia-orange rounded-full flex items-center justify-center flex-shrink-0">
+                      <CheckCircle className="w-3 h-3 text-white" />
+                    </div>
+                    <span className="text-white font-medium">{feature}</span>
+                  </div>
+                ))}
+              </div>
+
+              <button 
+                onClick={() => window.open('https://outlook.office365.com/owa/calendar/ACENCIAde@acencia.de/bookings/', '_blank')}
+                className="bg-acencia-orange hover:bg-acencia-orange-light text-white px-6 py-3 rounded-lg font-medium transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-acencia-orange focus:ring-offset-2 flex items-center space-x-2 hover:shadow-lg hover:-translate-y-0.5 transform"
+              >
+                <span>Kostenlose Demo buchen</span>
+                <ArrowRight className="w-4 h-4" />
+              </button>
+            </div>
+
+            {/* Right Content - Stats */}
+            <div className="bg-white rounded-lg p-8 border border-gray-200 hover:border-acencia-orange hover:shadow-xl hover:-translate-y-2 transition-all duration-300 transform">
+              <h3 className="text-blue-readable text-2xl font-heading font-semibold mb-6 tracking-tight">
+                bKV Vorteile im Überblick
+              </h3>
+              
+              <div className="space-y-6">
+                <div className="flex items-center space-x-4">
+                  <TrendingUp className="w-8 h-8 text-acencia-orange" />
+                  <div>
+                    <div className="text-blue-readable text-lg font-semibold">Steuervorteile</div>
+                    <div className="text-blue-readable text-sm opacity-70">Bis zu 600€ pro Mitarbeiter steuerfrei</div>
                   </div>
                 </div>
-              </Link>
-            ))}
-            
-            {/* Placeholder cards for future content */}
-            <div className="bg-white rounded-lg p-6 border border-gray-200 opacity-50">
-              <div className="w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center mb-4">
-                <Users className="w-6 h-6 text-gray-400" />
+                
+                <div className="flex items-center space-x-4">
+                  <Users className="w-8 h-8 text-acencia-orange" />
+                  <div>
+                    <div className="text-blue-readable text-lg font-semibold">Mitarbeiterbindung</div>
+                    <div className="text-blue-readable text-sm opacity-70">Deutlich höhere Zufriedenheit</div>
+                  </div>
+                </div>
+                
+                <div className="flex items-center space-x-4">
+                  <Building className="w-8 h-8 text-acencia-orange" />
+                  <div>
+                    <div className="text-blue-readable text-lg font-semibold">Arbeitgeberimage</div>
+                    <div className="text-blue-readable text-sm opacity-70">Attraktiverer Arbeitgeber</div>
+                  </div>
+                </div>
+                
+                <div className="flex items-center space-x-4">
+                  <Star className="w-8 h-8 text-acencia-orange" />
+                  <div>
+                    <div className="text-blue-readable text-lg font-semibold">Qualität</div>
+                    <div className="text-blue-readable text-sm opacity-70">Premium Gesundheitsleistungen</div>
+                  </div>
+                </div>
               </div>
-              <h3 className="text-lg font-semibold text-gray-600 mb-2">Für Arbeitnehmer</h3>
-              <p className="text-gray-500 text-sm">Folgt in Kürze</p>
-            </div>
-            
-            <div className="bg-white rounded-lg p-6 border border-gray-200 opacity-50">
-              <div className="w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center mb-4">
-                <TrendingUp className="w-6 h-6 text-gray-400" />
-              </div>
-              <h3 className="text-lg font-semibold text-gray-600 mb-2">Aktuelles</h3>
-              <p className="text-gray-500 text-sm">Folgt in Kürze</p>
             </div>
           </div>
         </div>
       </section>
-      
+
+      {/* CTA Section */}
+      <section className="bg-acencia py-16 md:py-20">
+        <div className="max-w-[1200px] mx-auto px-6 md:px-8">
+          <div className="bg-white rounded-lg p-8 text-center border border-gray-200 hover:border-acencia-orange hover:shadow-xl transition-all duration-300">
+            <h2 className="text-blue-readable text-3xl font-heading font-semibold mb-4 tracking-tight">
+              Starten Sie mit der bKV
+            </h2>
+            <p className="text-blue-readable mb-8 max-w-2xl mx-auto leading-relaxed">
+              Verbessern Sie die Gesundheitsversorgung Ihrer Mitarbeiter und stärken Sie gleichzeitig 
+              Ihre Position als attraktiver Arbeitgeber.
+            </p>
+            
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <button 
+                onClick={() => window.open('https://outlook.office365.com/owa/calendar/ACENCIAde@acencia.de/bookings/', '_blank')}
+                className="bg-acencia-orange hover:bg-acencia-orange-light text-white px-6 py-3 rounded-lg font-medium transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-acencia-orange focus:ring-offset-2 flex items-center justify-center space-x-2 hover:shadow-lg hover:-translate-y-0.5 transform"
+              >
+                <span>Jetzt Beratung buchen</span>
+                <ArrowRight className="w-4 h-4" />
+              </button>
+              
+              <Link 
+                to="/kontakt"
+                className="border border-acencia-orange text-acencia-orange hover:bg-acencia-orange hover:text-white px-6 py-3 rounded-lg font-medium transition-all duration-300 flex items-center justify-center space-x-2 hover:shadow-lg hover:-translate-y-0.5 transform"
+              >
+                <span>Mehr Informationen</span>
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <Footer />
     </div>
   );

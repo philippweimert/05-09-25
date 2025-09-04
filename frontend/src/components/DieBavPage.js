@@ -1,425 +1,214 @@
-import React, { useEffect, useState } from "react";
-import { Link, useLocation } from "react-router-dom";
+import React from "react";
+import { Link } from "react-router-dom";
 import Header from "./Header";
 import Footer from "./Footer";
-import { Button } from "./ui/button";
-import { Shield, Users, TrendingUp, ArrowRight, Building2, AlertTriangle, CheckCircle, ChevronDown, ChevronUp, Play } from "lucide-react";
+import { ArrowRight, CheckCircle, Users, Shield, Clock, TrendingUp, Building, Briefcase, Globe } from "lucide-react";
 
 const DieBavPage = () => {
-  const [isChallengesExpanded, setIsChallengesExpanded] = useState(false);
-  const location = useLocation();
-  const [autoplay, setAutoplay] = useState(false);
-  const [showVideoOverlay, setShowVideoOverlay] = useState(false);
-  const [player, setPlayer] = useState(null);
-  
-  useEffect(() => {
-    window.scrollTo(0, 0);
-    
-    // Check for autoplay parameter
-    const urlParams = new URLSearchParams(location.search);
-    if (urlParams.get('autoplay') === 'true') {
-      setAutoplay(true);
-    }
-    
-    // Check if URL has hash for challenges section
-    if (window.location.hash === '#herausforderungen') {
-      setTimeout(() => {
-        setIsChallengesExpanded(true);
-        // Scroll to challenges section after a short delay
-        setTimeout(() => {
-          const challengesElement = document.getElementById('herausforderungen');
-          if (challengesElement) {
-            challengesElement.scrollIntoView({ behavior: 'smooth' });
-          }
-        }, 100);
-      }, 500);
-    }
-  }, [location]);
-
-  useEffect(() => {
-    // Load YouTube Player API if autoplay is enabled
-    if (autoplay) {
-      const loadYouTubeAPI = () => {
-        if (window.YT && window.YT.Player) {
-          initializePlayer();
-          return;
-        }
-
-        const script = document.createElement('script');
-        script.src = 'https://www.youtube.com/iframe_api';
-        script.async = true;
-        document.body.appendChild(script);
-
-        window.onYouTubeIframeAPIReady = () => {
-          initializePlayer();
-        };
-      };
-
-      const initializePlayer = () => {
-        setTimeout(() => {
-          try {
-            const ytPlayer = new window.YT.Player('youtube-player', {
-              videoId: 'Dw1XYzzPTkY',
-              events: {
-                onReady: (event) => {
-                  setPlayer(event.target);
-                  event.target.playVideo();
-                },
-                onStateChange: (event) => {
-                  if (event.data === window.YT.PlayerState.ENDED) {
-                    setShowVideoOverlay(true);
-                  }
-                }
-              }
-            });
-          } catch (error) {
-            console.error('Error initializing YouTube player:', error);
-          }
-        }, 500);
-      };
-
-      loadYouTubeAPI();
-    }
-  }, [autoplay]);
-
-  const challenges = [
+  const benefits = [
     {
-      title: "Komplexe Verwaltung",
-      description: "bAV-Verwaltung ist administrativ sehr komplex und fehleranfällig"
+      icon: <Shield className="w-5 h-5" />,
+      title: "Rechtssicherheit",
+      description: "100% konforme Umsetzung aller gesetzlichen Vorgaben"
     },
     {
-      title: "Zeitaufwand", 
-      description: "Manuelle Prozesse binden wertvolle HR-Ressourcen"
+      icon: <Clock className="w-5 h-5" />,
+      title: "Zeitersparnis",
+      description: "Bis zu 90% weniger Verwaltungsaufwand für HR-Teams"
     },
     {
-      title: "Rechtsunsicherheit",
-      description: "Ständige Gesetzesänderungen erfordern permanente Überwachung"
+      icon: <TrendingUp className="w-5 h-5" />,
+      title: "Skalierbarkeit", 
+      description: "Wächst automatisch mit Ihrem Unternehmen mit"
     },
     {
-      title: "Systembrüche",
-      description: "Fehlende Integration führt zu Medienbrüchen und Doppelerfassung"
+      icon: <Users className="w-5 h-5" />,
+      title: "Mitarbeiterzufriedenheit",
+      description: "Attraktive Zusatzleistung zur Mitarbeiterbindung"
     }
   ];
 
-  const solutions = [
-    {
-      title: "Digitale Automatisierung",
-      description: "Vollautomatisierte Abwicklung eliminiert Fehlerquellen"
-    },
-    {
-      title: "HR-Entlastung",
-      description: "Bis zu 80% Zeitersparnis durch intelligente Automatisierung" 
-    },
-    {
-      title: "Compliance-Sicherheit",
-      description: "Immer aktuell und rechtssicher durch permanente Updates"
-    },
-    {
-      title: "Nahtlose Integration", 
-      description: "Durchgängiger Datenfluss in bestehende HR-Systeme"
-    }
-  ];
-
-  const moreInfoBoxes = [
-    {
-      title: "Für Unternehmen",
-      description: "Alles Wichtige über Pflichten, Herausforderungen, Chancen und Vorteile der bAV für Arbeitgeber.",
-      icon: <Building2 className="w-6 h-6" />,
-      link: "/die-bav/x"
-    },
-    {
-      title: "Für Arbeitnehmer", 
-      description: "Erfahren Sie, wie Sie von steuerlichen Vorteilen profitieren und Ihre Altersvorsorge optimieren.",
-      icon: <Users className="w-6 h-6" />,
-      link: "/die-bav/y"
-    },
-    {
-      title: "Aktuelles",
-      description: "Bleiben Sie informiert über die neuesten Entwicklungen, Gesetze und Trends in der bAV.",
-      icon: <TrendingUp className="w-6 h-6" />,
-      link: "/die-bav/aktuelles"
-    }
+  const features = [
+    "Automatisierte Beitragsverwaltung",
+    "Digitale Mitarbeiterkommunikation", 
+    "Compliance-Management",
+    "Reporting & Analytics",
+    "Mobile App für Mitarbeiter",
+    "24/7 Online-Portal"
   ];
 
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-acencia">
       <Header />
       
-      {/* Hero Section - Same structure as homepage */}
-      <section className="bg-white py-16 md:py-24">
+      {/* Hero Section */}
+      <section className="bg-acencia py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-6 md:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-            
-            {/* Left Column - 7/12 */}
-            <div className="lg:col-span-7">
-              <h1 className="text-5xl md:text-6xl font-semibold text-gray-900 mb-6 leading-tight tracking-tight">
-                Wir machen <span className="text-orange-600">bAV einfach!</span>
-              </h1>
-              
-              <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-                Entlasten Sie Ihr HR-Team mit unserer vollautomatisierten, digitalen All-in-One-Plattform für die betriebliche Altersvorsorge.
-              </p>
+          <div className="text-center mb-16">
+            <h1 className="text-5xl md:text-6xl font-heading font-semibold text-white mb-6 leading-tight tracking-tight">
+              Die <span className="text-orange-important">bAV</span>
+            </h1>
+            <p className="text-xl text-acencia-blue-light mb-4 leading-relaxed">
+              Betriebliche Altersvorsorge - einfach, digital, rechtssicher
+            </p>
+            <p className="text-base text-white max-w-3xl mx-auto leading-relaxed">
+              Entlasten Sie Ihr HR-Team und bieten Sie Ihren Mitarbeitern eine attraktive Zusatzleistung. 
+              Unsere digitale bAV-Lösung automatisiert alle Prozesse und sorgt für 100% Rechtssicherheit.
+            </p>
+          </div>
+        </div>
+      </section>
 
-              {/* Benefits List */}
-              <ul className="space-y-4 mb-8">
-                <li className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-orange-600 rounded-full mt-2.5 flex-shrink-0"></div>
-                  <span className="text-gray-700 text-base">100% digitale Verwaltung</span>
-                </li>
-                <li className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-orange-600 rounded-full mt-2.5 flex-shrink-0"></div>
-                  <span className="text-gray-700 text-base">Vollautomatisierte Prozesse</span>
-                </li>
-                <li className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-orange-600 rounded-full mt-2.5 flex-shrink-0"></div>
-                  <span className="text-gray-700 text-base">DSGVO-konform & rechtssicher</span>
-                </li>
-              </ul>
-
-              {/* CTA Button */}
-              <div className="mb-8">
-                <Button 
-                  className="bg-orange-600 hover:bg-orange-700 text-white px-6 py-3 rounded-lg font-medium transition-colors duration-150 flex items-center justify-center space-x-2"
-                  onClick={() => window.open('https://outlook.office365.com/owa/calendar/ACENCIAde@acencia.de/bookings/', '_blank')}
-                >
-                  <span>Jetzt starten</span>
-                  <ArrowRight className="w-4 h-4" />
-                </Button>
-              </div>
-
-              <p className="text-sm text-gray-500">
-                Informationen aus dem Geschäftsbetrieb gemäß §93 HGB
-              </p>
-            </div>
-
-            {/* Right Column - 5/12 */}
-            <div className="lg:col-span-5">
-              {/* Video Player */}
-              <div className="bg-gray-100 rounded-lg mb-8 relative overflow-hidden" style={{ aspectRatio: '16/9' }}>
-                {autoplay ? (
-                  <div className="relative w-full h-full">
-                    <iframe
-                      id="youtube-player"
-                      width="100%"
-                      height="100%"
-                      src={`https://www.youtube.com/embed/Dw1XYzzPTkY?enablejsapi=1&autoplay=1&controls=1&rel=0`}
-                      frameBorder="0"
-                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                      allowFullScreen
-                      className="absolute inset-0"
-                    ></iframe>
-                    
-                    {/* Video End Overlay */}
-                    {showVideoOverlay && (
-                      <div className="absolute inset-0 bg-black bg-opacity-75 flex items-center justify-center z-10">
-                        <div className="bg-white rounded-xl p-8 text-center max-w-sm mx-4">
-                          <h3 className="text-xl font-semibold text-gray-900 mb-4">Video beendet</h3>
-                          <div className="space-y-3">
-                            <button
-                              onClick={() => {
-                                if (player) {
-                                  player.seekTo(0);
-                                  player.playVideo();
-                                  setShowVideoOverlay(false);
-                                }
-                              }}
-                              className="w-full bg-orange-600 hover:bg-orange-700 text-white px-4 py-2 rounded-lg font-medium transition-colors duration-150"
-                            >
-                              Erneut ansehen
-                            </button>
-                            <Link 
-                              to="/bav-rechtliche-grundlagen"
-                              className="block w-full bg-gray-100 hover:bg-gray-200 text-gray-900 px-4 py-2 rounded-lg font-medium transition-colors duration-150"
-                            >
-                              Gesetzliche Pflichten - bAV
-                            </Link>
-                          </div>
-                        </div>
-                      </div>
-                    )}
-                  </div>
-                ) : (
-                  <div className="flex items-center justify-center h-full">
-                    <div className="text-center">
-                      <div className="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                        <Play className="w-8 h-8 text-orange-600" />
-                      </div>
-                      <h3 className="text-gray-900 font-medium text-base mb-2">Betriebliche Altersvorsorge einfach einrichten</h3>
-                      <p className="text-gray-600 text-sm">Sehen Sie, wie ACENCIA Ihre bAV digitalisiert</p>
+      {/* Benefits Section */}
+      <section className="bg-acencia py-16 md:py-20">
+        <div className="max-w-[1200px] mx-auto px-6 md:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-heading font-semibold text-white mb-4 tracking-tight">
+              Warum digitale bAV?
+            </h2>
+            <p className="text-acencia-blue-light max-w-2xl mx-auto">
+              Die Vorteile einer modernen, automatisierten betrieblichen Altersvorsorge
+            </p>
+          </div>
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {benefits.map((benefit, index) => (
+              <div 
+                key={index}
+                className="bg-white rounded-lg p-6 border border-gray-200 hover:border-acencia-orange hover:shadow-xl hover:-translate-y-2 transition-all duration-300 transform group"
+              >
+                <div className="flex items-start space-x-4">
+                  <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-acencia to-acencia-blue rounded-lg flex items-center justify-center group-hover:from-acencia-orange group-hover:to-acencia-orange-light transition-all duration-300">
+                    <div className="text-white">
+                      {benefit.icon}
                     </div>
                   </div>
-                )}
-              </div>
-
-              {/* Onboarding Card */}
-              <div className="bg-green-50 border border-green-200 rounded-lg p-6">
-                <div className="flex items-center space-x-2 mb-2">
-                  <CheckCircle className="w-4 h-4 text-green-600" />
-                  <span className="text-green-800 font-medium text-sm">0,00 € Onboarding</span>
-                </div>
-                <p className="text-green-700 text-sm">Bis zum 01.01.2027</p>
-                <Button className="w-full mt-4 bg-white border border-green-300 text-green-800 hover:bg-green-50 text-sm py-2">
-                  KOSTENFREI
-                </Button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Definition Section */}
-      <section className="bg-gray-50 py-16 md:py-20">
-        <div className="max-w-[1200px] mx-auto px-6 md:px-8">
-          <div className="bg-white rounded-lg p-8 border border-gray-200">
-            <div className="flex items-center mb-6">
-              <div className="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mr-4">
-                <Shield className="w-6 h-6 text-orange-600" />
-              </div>
-              <h2 className="text-3xl font-semibold text-gray-900 tracking-tight">
-                Was ist betriebliche Altersvorsorge?
-              </h2>
-            </div>
-            
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-              <div>
-                <p className="text-gray-700 leading-relaxed">
-                  Die betriebliche Altersvorsorge (bAV) ist eine Form der privaten Altersvorsorge, die über den Arbeitgeber organisiert wird. 
-                  Sie ergänzt die gesetzliche Rente und bietet Arbeitnehmern die Möglichkeit, zusätzliche Rentenansprüche aufzubauen.
-                </p>
-              </div>
-              <div>
-                <p className="text-gray-700 leading-relaxed">
-                  Seit 2002 haben alle Arbeitnehmer einen Rechtsanspruch auf betriebliche Altersvorsorge durch Entgeltumwandlung. 
-                  Dabei wird ein Teil des Bruttogehalts für die Altersvorsorge verwendet, wodurch sich die Steuer- und Sozialabgabenlast reduziert.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Challenges Section */}
-      <section className="bg-white py-16 md:py-20">
-        <div className="max-w-[1200px] mx-auto px-6 md:px-8">
-          <div id="herausforderungen">
-            <div 
-              className="cursor-pointer bg-white border border-gray-200 rounded-lg p-6 hover:border-gray-300 transition-all duration-150"
-              onClick={() => setIsChallengesExpanded(!isChallengesExpanded)}
-            >
-              <div className="flex items-center justify-between">
-                <div className="flex items-center space-x-4">
-                  <div className="w-12 h-12 bg-red-50 rounded-lg flex items-center justify-center">
-                    <AlertTriangle className="w-6 h-6 text-red-600" />
-                  </div>
-                  <div>
-                    <h3 className="text-xl font-semibold text-gray-900 mb-1">
-                      bAV-Verwaltung ist komplex, zeitaufwendig und fehleranfällig
+                  <div className="flex-1">
+                    <h3 className="text-blue-readable text-lg font-heading font-semibold mb-2 group-hover:text-acencia-orange transition-colors duration-300">
+                      {benefit.title}
                     </h3>
-                    <p className="text-gray-600 text-sm">
-                      Klicken Sie hier, um die Herausforderungen und unsere Lösungen zu sehen
+                    <p className="text-blue-readable leading-relaxed text-sm group-hover:text-acencia-blue transition-colors duration-300">
+                      {benefit.description}
                     </p>
                   </div>
                 </div>
-                <div className="text-gray-400">
-                  {isChallengesExpanded ? (
-                    <ChevronUp className="w-5 h-5" />
-                  ) : (
-                    <ChevronDown className="w-5 h-5" />
-                  )}
-                </div>
               </div>
-            </div>
-
-            {/* Expandable Content */}
-            <div className={`transition-all duration-200 overflow-hidden ${
-              isChallengesExpanded ? 'max-h-[2000px] opacity-100 mt-6' : 'max-h-0 opacity-0'
-            }`}>
-              <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-                {/* Challenges */}
-                <div className="bg-white rounded-lg p-6 border border-gray-200">
-                  <h4 className="text-lg font-semibold text-gray-900 mb-4 flex items-center">
-                    <AlertTriangle className="w-5 h-5 text-red-600 mr-2" />
-                    Herausforderungen
-                  </h4>
-                  <ul className="space-y-3">
-                    {challenges.map((challenge, index) => (
-                      <li key={index} className="flex items-start space-x-3">
-                        <div className="w-2 h-2 bg-red-500 rounded-full mt-2 flex-shrink-0"></div>
-                        <div>
-                          <h5 className="text-sm font-medium text-gray-900 mb-1">{challenge.title}</h5>
-                          <p className="text-sm text-gray-600">{challenge.description}</p>
-                        </div>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-
-                {/* Solutions */}
-                <div className="bg-white rounded-lg p-6 border border-gray-200">
-                  <h4 className="text-lg font-semibold text-gray-900 mb-4 flex items-center">
-                    <CheckCircle className="w-5 h-5 text-green-600 mr-2" />
-                    Unsere Lösungen
-                  </h4>
-                  <ul className="space-y-3">
-                    {solutions.map((solution, index) => (
-                      <li key={index} className="flex items-start space-x-3">
-                        <CheckCircle className="w-4 h-4 text-green-600 mt-0.5 flex-shrink-0" />
-                        <div>
-                          <h5 className="text-sm font-medium text-gray-900 mb-1">{solution.title}</h5>
-                          <p className="text-sm text-gray-600">{solution.description}</p>
-                        </div>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* More Info Section */}
-      <section className="bg-gray-50 py-16 md:py-20">
-        <div className="max-w-[1200px] mx-auto px-6 md:px-8">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl font-semibold text-gray-900 mb-4 tracking-tight">
-              Mehr erfahren
-            </h2>
-          </div>
-          
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {moreInfoBoxes.map((box, index) => (
-              <Link 
-                key={index}
-                to={box.link}
-                className="group block"
-              >
-                <div className="bg-white rounded-lg p-6 border border-gray-200 hover:border-gray-300 transition-all duration-150 h-full">
-                  <div className="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mb-4 group-hover:bg-orange-200 transition-all duration-150">
-                    <div className="text-orange-600 group-hover:text-orange-700 transition-colors duration-150">
-                      {box.icon}
-                    </div>
-                  </div>
-                  
-                  <h3 className="text-lg font-semibold text-gray-900 mb-2 group-hover:text-orange-600 transition-colors duration-150">
-                    {box.title}
-                  </h3>
-                  
-                  <p className="text-gray-600 leading-relaxed mb-4 text-sm">
-                    {box.description}
-                  </p>
-                  
-                  <div className="flex items-center text-orange-600 group-hover:text-orange-700 transition-colors duration-150">
-                    <span className="text-sm font-medium">Mehr erfahren</span>
-                    <ArrowRight className="w-4 h-4 ml-1 group-hover:translate-x-0.5 transition-transform duration-150" />
-                  </div>
-                </div>
-              </Link>
             ))}
           </div>
         </div>
       </section>
-      
+
+      {/* Features Section */}
+      <section className="bg-acencia py-16 md:py-20">
+        <div className="max-w-[1200px] mx-auto px-6 md:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            
+            {/* Left Content */}
+            <div>
+              <h2 className="text-3xl font-heading font-semibold text-white mb-6 tracking-tight">
+                Alles aus einer Hand
+              </h2>
+              <p className="text-acencia-blue-light mb-8 leading-relaxed">
+                Von der rechtlichen Prüfung bis zur täglichen Verwaltung - wir übernehmen alle Aspekte 
+                Ihrer betrieblichen Altersvorsorge und machen sie vollständig digital.
+              </p>
+              
+              <div className="space-y-3 mb-8">
+                {features.map((feature, index) => (
+                  <div key={index} className="flex items-center space-x-3">
+                    <div className="w-5 h-5 bg-acencia-orange rounded-full flex items-center justify-center flex-shrink-0">
+                      <CheckCircle className="w-3 h-3 text-white" />
+                    </div>
+                    <span className="text-white font-medium">{feature}</span>
+                  </div>
+                ))}
+              </div>
+
+              <button 
+                onClick={() => window.open('https://outlook.office365.com/owa/calendar/ACENCIAde@acencia.de/bookings/', '_blank')}
+                className="bg-acencia-orange hover:bg-acencia-orange-light text-white px-6 py-3 rounded-lg font-medium transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-acencia-orange focus:ring-offset-2 flex items-center space-x-2 hover:shadow-lg hover:-translate-y-0.5 transform"
+              >
+                <span>Kostenlose Beratung buchen</span>
+                <ArrowRight className="w-4 h-4" />
+              </button>
+            </div>
+
+            {/* Right Content - Stats */}
+            <div className="bg-white rounded-lg p-8 border border-gray-200 hover:border-acencia-orange hover:shadow-xl hover:-translate-y-2 transition-all duration-300 transform">
+              <h3 className="text-blue-readable text-2xl font-heading font-semibold mb-6 tracking-tight">
+                Unsere Erfolgszahlen
+              </h3>
+              
+              <div className="space-y-6">
+                <div className="flex items-center space-x-4">
+                  <Building className="w-8 h-8 text-acencia-orange" />
+                  <div>
+                    <div className="text-blue-readable text-2xl font-bold">500+</div>
+                    <div className="text-blue-readable text-sm opacity-70">Betreute Unternehmen</div>
+                  </div>
+                </div>
+                
+                <div className="flex items-center space-x-4">
+                  <Users className="w-8 h-8 text-acencia-orange" />
+                  <div>
+                    <div className="text-blue-readable text-2xl font-bold">25.000+</div>
+                    <div className="text-blue-readable text-sm opacity-70">Verwaltete Verträge</div>
+                  </div>
+                </div>
+                
+                <div className="flex items-center space-x-4">
+                  <Briefcase className="w-8 h-8 text-acencia-orange" />
+                  <div>
+                    <div className="text-blue-readable text-2xl font-bold">30+</div>
+                    <div className="text-blue-readable text-sm opacity-70">Jahre Erfahrung</div>
+                  </div>
+                </div>
+                
+                <div className="flex items-center space-x-4">
+                  <Globe className="w-8 h-8 text-acencia-orange" />
+                  <div>
+                    <div className="text-blue-readable text-2xl font-bold">100%</div>
+                    <div className="text-blue-readable text-sm opacity-70">Digital & automatisiert</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section className="bg-acencia py-16 md:py-20">
+        <div className="max-w-[1200px] mx-auto px-6 md:px-8">
+          <div className="bg-white rounded-lg p-8 text-center border border-gray-200 hover:border-acencia-orange hover:shadow-xl transition-all duration-300">
+            <h2 className="text-blue-readable text-3xl font-heading font-semibold mb-4 tracking-tight">
+              Bereit für die digitale bAV?
+            </h2>
+            <p className="text-blue-readable mb-8 max-w-2xl mx-auto leading-relaxed">
+              Lassen Sie uns gemeinsam Ihre betriebliche Altersvorsorge modernisieren. 
+              Kostenlose Beratung und unverbindliche Erstanalyse.
+            </p>
+            
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <button 
+                onClick={() => window.open('https://outlook.office365.com/owa/calendar/ACENCIAde@acencia.de/bookings/', '_blank')}
+                className="bg-acencia-orange hover:bg-acencia-orange-light text-white px-6 py-3 rounded-lg font-medium transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-acencia-orange focus:ring-offset-2 flex items-center justify-center space-x-2 hover:shadow-lg hover:-translate-y-0.5 transform"
+              >
+                <span>Jetzt Termin vereinbaren</span>
+                <ArrowRight className="w-4 h-4" />
+              </button>
+              
+              <Link 
+                to="/kontakt"
+                className="border border-acencia-orange text-acencia-orange hover:bg-acencia-orange hover:text-white px-6 py-3 rounded-lg font-medium transition-all duration-300 flex items-center justify-center space-x-2 hover:shadow-lg hover:-translate-y-0.5 transform"
+              >
+                <span>Kontakt aufnehmen</span>
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <Footer />
     </div>
   );
