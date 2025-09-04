@@ -58,39 +58,39 @@ const AboutPage = () => {
               <div className="w-12 h-12 bg-acencia-orange rounded-lg flex items-center justify-center mr-4">
                 <Lightbulb className="w-6 h-6 text-white" />
               </div>
-              <h2 className="text-3xl font-semibold text-gray-900 tracking-tight">
+              <h2 className="text-3xl font-heading font-semibold text-white tracking-tight">
                 Unsere Mission
               </h2>
             </div>
             
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
               <div>
-                <p className="text-gray-700 leading-relaxed mb-4">
+                <p className="text-white leading-relaxed mb-4">
                   Wir digitalisieren und automatisieren die betriebliche Altersvorsorge, um HR-Teams zu entlasten 
                   und Unternehmen dabei zu helfen, ihren Mitarbeitern attraktive Zusatzleistungen zu bieten.
                 </p>
-                <p className="text-gray-700 leading-relaxed">
+                <p className="text-white leading-relaxed">
                   Unser Ziel ist es, die Komplexität der bAV zu reduzieren und durch intelligente Technologie 
                   eine reibungslose, rechtssichere Abwicklung zu gewährleisten.
                 </p>
               </div>
-              <div className="bg-orange-50 rounded-lg p-6 border border-orange-200">
-                <h3 className="text-lg font-semibold text-gray-900 mb-4">Warum ACENCIA?</h3>
-                <ul className="space-y-2 text-gray-700 text-sm">
+              <div className="bg-acencia-orange rounded-lg p-6 border border-acencia-orange-light">
+                <h3 className="text-lg font-heading font-semibold text-white mb-4">Warum ACENCIA?</h3>
+                <ul className="space-y-2 text-acencia-orange-light text-sm">
                   <li className="flex items-start space-x-2">
-                    <div className="w-2 h-2 bg-orange-600 rounded-full mt-2 flex-shrink-0"></div>
+                    <div className="w-2 h-2 bg-white rounded-full mt-2 flex-shrink-0"></div>
                     <span>30+ Jahre Branchenerfahrung</span>
                   </li>
                   <li className="flex items-start space-x-2">
-                    <div className="w-2 h-2 bg-orange-600 rounded-full mt-2 flex-shrink-0"></div>
+                    <div className="w-2 h-2 bg-white rounded-full mt-2 flex-shrink-0"></div>
                     <span>100% digitale Lösungen</span>
                   </li>
                   <li className="flex items-start space-x-2">
-                    <div className="w-2 h-2 bg-orange-600 rounded-full mt-2 flex-shrink-0"></div>
+                    <div className="w-2 h-2 bg-white rounded-full mt-2 flex-shrink-0"></div>
                     <span>DSGVO-konforme Abwicklung</span>
                   </li>
                   <li className="flex items-start space-x-2">
-                    <div className="w-2 h-2 bg-orange-600 rounded-full mt-2 flex-shrink-0"></div>
+                    <div className="w-2 h-2 bg-white rounded-full mt-2 flex-shrink-0"></div>
                     <span>Persönliche Betreuung</span>
                   </li>
                 </ul>
@@ -101,13 +101,13 @@ const AboutPage = () => {
       </section>
 
       {/* Values Section */}
-      <section className="bg-white py-16 md:py-20">
+      <section className="bg-acencia py-16 md:py-20">
         <div className="max-w-[1200px] mx-auto px-6 md:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-semibold text-gray-900 mb-4 tracking-tight">
+            <h2 className="text-3xl font-heading font-semibold text-white mb-4 tracking-tight">
               Unsere Werte
             </h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
+            <p className="text-acencia-blue-light max-w-2xl mx-auto">
               Diese Grundsätze leiten unser tägliches Handeln und prägen unsere Zusammenarbeit mit Kunden und Partnern.
             </p>
           </div>
@@ -116,19 +116,19 @@ const AboutPage = () => {
             {values.map((value, index) => (
               <div 
                 key={index}
-                className="bg-white rounded-lg p-6 border border-gray-200 hover:border-gray-300 transition-all duration-150"
+                className="bg-acencia-blue rounded-lg p-6 border border-acencia-blue-light hover:border-acencia-orange transition-all duration-150"
               >
                 <div className="flex items-start space-x-4">
-                  <div className="flex-shrink-0 w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center">
-                    <div className="text-orange-600">
+                  <div className="flex-shrink-0 w-12 h-12 bg-acencia-orange rounded-lg flex items-center justify-center">
+                    <div className="text-white">
                       {value.icon}
                     </div>
                   </div>
                   <div className="flex-1">
-                    <h3 className="text-lg font-semibold text-gray-900 mb-2">
+                    <h3 className="text-lg font-heading font-semibold text-white mb-2">
                       {value.title}
                     </h3>
-                    <p className="text-gray-600 leading-relaxed text-sm">
+                    <p className="text-acencia-blue-light leading-relaxed text-sm">
                       {value.description}
                     </p>
                   </div>
@@ -140,24 +140,24 @@ const AboutPage = () => {
       </section>
 
       {/* Company Info */}
-      <section className="bg-gray-50 py-16 md:py-20">
+      <section className="bg-acencia py-16 md:py-20">
         <div className="max-w-[1200px] mx-auto px-6 md:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             
             {/* Company Details */}
-            <div className="bg-white rounded-lg p-8 border border-gray-200">
+            <div className="bg-acencia-blue rounded-lg p-8 border border-acencia-blue-light">
               <div className="flex items-center mb-6">
-                <div className="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mr-4">
-                  <Award className="w-6 h-6 text-orange-600" />
+                <div className="w-12 h-12 bg-acencia-orange rounded-lg flex items-center justify-center mr-4">
+                  <Award className="w-6 h-6 text-white" />
                 </div>
-                <h3 className="text-2xl font-semibold text-gray-900 tracking-tight">
+                <h3 className="text-2xl font-heading font-semibold text-white tracking-tight">
                   Unternehmen
                 </h3>
               </div>
               
-              <div className="space-y-4 text-gray-700">
+              <div className="space-y-4 text-white">
                 <div>
-                  <h4 className="font-semibold text-gray-900 mb-2">Gründung</h4>
+                  <h4 className="font-semibold text-white mb-2">Gründung</h4>
                   <p className="text-sm">Seit über 30 Jahren am Markt etabliert</p>
                 </div>
                 
