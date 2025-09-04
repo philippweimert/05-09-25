@@ -41,30 +41,30 @@ const Header = () => {
             >
               <Link 
                 to="/die-bav" 
-                className="text-gray-700 hover:text-gray-900 font-medium text-sm transition-colors duration-200 py-2"
+                className="text-white hover:text-acencia-orange font-medium text-sm transition-colors duration-200 py-2"
               >
                 bAV
               </Link>
               
               {/* Clean Dropdown */}
-              <div className={`absolute top-full left-0 mt-2 w-48 bg-white border border-gray-200 rounded-lg shadow-sm py-2 transition-all duration-200 ${
+              <div className={`absolute top-full left-0 mt-2 w-48 bg-acencia-blue border border-acencia-blue-light rounded-lg shadow-sm py-2 transition-all duration-200 ${
                 isBavDropdownOpen ? 'opacity-100 visible' : 'opacity-0 invisible'
               }`}>
                 <Link 
                   to="/die-bav/x" 
-                  className="block px-4 py-2 text-sm text-gray-700 hover:text-gray-900 hover:bg-gray-50 transition-colors duration-150"
+                  className="block px-4 py-2 text-sm text-white hover:text-acencia-orange hover:bg-acencia-blue-light transition-colors duration-150"
                 >
                   Für Unternehmen
                 </Link>
                 <Link 
                   to="/die-bav/y" 
-                  className="block px-4 py-2 text-sm text-gray-700 hover:text-gray-900 hover:bg-gray-50 transition-colors duration-150"
+                  className="block px-4 py-2 text-sm text-white hover:text-acencia-orange hover:bg-acencia-blue-light transition-colors duration-150"
                 >
                   Für Arbeitnehmer
                 </Link>
                 <Link 
                   to="/die-bav/aktuelles" 
-                  className="block px-4 py-2 text-sm text-gray-700 hover:text-gray-900 hover:bg-gray-50 transition-colors duration-150"
+                  className="block px-4 py-2 text-sm text-white hover:text-acencia-orange hover:bg-acencia-blue-light transition-colors duration-150"
                 >
                   Aktuelles
                 </Link>
