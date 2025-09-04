@@ -26,7 +26,7 @@ const Header = () => {
           {/* Logo - Clean & Professional */}
           <div className="flex-shrink-0">
             <Link to="/" className="flex items-center transition-opacity duration-200 hover:opacity-80">
-              <span className="text-2xl font-semibold text-gray-900 tracking-tight">
+              <span className="text-2xl font-heading font-semibold text-white tracking-tight">
                 ACENCIA
               </span>
             </Link>
