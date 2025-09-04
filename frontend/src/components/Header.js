@@ -187,31 +187,31 @@ const Header = () => {
         <div className={`md:hidden transition-all duration-200 overflow-hidden ${
           isMenuOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
         }`}>
-          <div className="px-6 py-4 space-y-1 bg-white border-t border-gray-200">
+          <div className="px-6 py-4 space-y-1 bg-acencia border-t border-acencia-blue">
             <Link
               to="/die-bav"
-              className="block py-3 text-gray-700 hover:text-gray-900 font-medium text-sm transition-colors duration-150"
+              className="block py-3 text-white hover:text-acencia-orange font-medium text-sm transition-colors duration-150"
               onClick={() => setIsMenuOpen(false)}
             >
               bAV
             </Link>
             <Link
               to="/bkv"
-              className="block py-3 text-gray-700 hover:text-gray-900 font-medium text-sm transition-colors duration-150"
+              className="block py-3 text-white hover:text-acencia-orange font-medium text-sm transition-colors duration-150"
               onClick={() => setIsMenuOpen(false)}
             >
               bKV
             </Link>
             <Link
               to="/buv"
-              className="block py-3 text-gray-700 hover:text-gray-900 font-medium text-sm transition-colors duration-150"
+              className="block py-3 text-white hover:text-acencia-orange font-medium text-sm transition-colors duration-150"
               onClick={() => setIsMenuOpen(false)}
             >
               bUV
             </Link>
             <Link
               to="/ueber-uns"
-              className="block py-3 text-gray-700 hover:text-gray-900 font-medium text-sm transition-colors duration-150"
+              className="block py-3 text-white hover:text-acencia-orange font-medium text-sm transition-colors duration-150"
               onClick={() => setIsMenuOpen(false)}
             >
               Über uns
@@ -219,7 +219,7 @@ const Header = () => {
             
             <div className="pt-4">
               <button 
-                className="w-full bg-orange-500 hover:bg-orange-600 text-white py-3 rounded-lg text-sm font-medium transition-colors duration-200"
+                className="w-full bg-acencia-orange hover:bg-acencia-orange-light text-white py-3 rounded-lg text-sm font-medium transition-colors duration-200"
                 onClick={() => {
                   window.open('https://www.smartcloudservices.de/acencia/login/login.do', '_blank');
                   setIsMenuOpen(false);
