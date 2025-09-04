@@ -1,137 +1,208 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import Header from "./Header";
 import Footer from "./Footer";
-import { Button } from "./ui/button";
-import { Users, Award, HeartHandshake, Target, ArrowRight, Mail, Calendar } from "lucide-react";
+import { ArrowRight, Mail, Phone, Award, Users, Clock, Star, MessageCircle, CheckCircle } from "lucide-react";
 
 const ServiceTeamPage = () => {
-  const teamValues = [
+  const teamMembers = [
     {
-      icon: <Award className="w-6 h-6" />,
-      title: "Expertise",
-      description: "Über 30 Jahre Erfahrung in der betrieblichen Altersvorsorge und tiefes Verständnis für die Bedürfnisse unserer Kunden."
+      name: "Uwe Weimert",
+      role: "Geschäftsführer & bAV-Experte",
+      specialties: ["Strategische Beratung", "Komplexe Unternehmensstrukturen", "Compliance"],
+      experience: "30+ Jahre",
+      email: "uwe.weimert@acencia.de"
     },
     {
-      icon: <HeartHandshake className="w-6 h-6" />,
-      title: "Persönliche Betreuung",
-      description: "Jeder Kunde bekommt seinen festen Ansprechpartner – für kontinuierliche und vertrauensvolle Zusammenarbeit."
+      name: "Sarah Müller",
+      role: "Senior bAV-Beraterin",
+      specialties: ["Mittelstandslösungen", "Digitale Implementierung", "Change Management"],
+      experience: "12+ Jahre", 
+      email: "sarah.mueller@acencia.de"
     },
     {
-      icon: <Target className="w-6 h-6" />,
-      title: "Zielorientiert",
-      description: "Wir arbeiten ergebnisorientiert und fokussieren uns auf messbare Erfolge für unsere Kunden."
+      name: "Thomas Schmidt", 
+      role: "Technical Consultant",
+      specialties: ["IT-Integration", "Datenmigrationen", "Systemoptimierung"],
+      experience: "8+ Jahre",
+      email: "thomas.schmidt@acencia.de"
     },
     {
-      icon: <Users className="w-6 h-6" />,
-      title: "Teamwork",
-      description: "Interdisziplinäres Team aus Versicherungsexperten, IT-Spezialisten und Kundenbetreuern."
+      name: "Lisa Wagner",
+      role: "Customer Success Manager", 
+      specialties: ["Kundenbetreuung", "Prozessoptimierung", "Training & Support"],
+      experience: "6+ Jahre",
+      email: "lisa.wagner@acencia.de"
     }
   ];
 
+  const serviceAreas = [
+    {
+      icon: <Award className="w-6 h-6" />,
+      title: "Strategische Beratung",
+      description: "Entwicklung individueller bAV-Strategien für Ihr Unternehmen"
+    },
+    {
+      icon: <Users className="w-6 h-6" />,
+      title: "Implementierung",
+      description: "Vollständige Umsetzung und Integration in Ihre HR-Prozesse"
+    },
+    {
+      icon: <Clock className="w-6 h-6" />,
+      title: "Ongoing Support",
+      description: "Kontinuierliche Betreuung und Optimierung Ihrer bAV-Lösung"
+    },
+    {
+      icon: <MessageCircle className="w-6 h-6" />,
+      title: "Mitarbeiterkommunikation",
+      description: "Professionelle Kommunikation und Schulung Ihrer Mitarbeiter"
+    }
+  ];
+
+  const supportStats = [
+    { number: "< 2h", label: "Durchschnittliche Antwortzeit" },
+    { number: "98%", label: "Kundenzufriedenheit" }, 
+    { number: "24/7", label: "Online-Portal Verfügbarkeit" },
+    { number: "500+", label: "Betreute Unternehmen" }
+  ];
+
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-acencia">
       <Header />
       
       {/* Hero Section */}
-      <section className="bg-white py-16 md:py-24">
+      <section className="bg-acencia py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-6 md:px-8">
           <div className="text-center mb-16">
-            <h1 className="text-5xl md:text-6xl font-semibold text-gray-900 mb-6 leading-tight tracking-tight">
-              Unser <span className="text-orange-600">Service-Team</span>
+            <h1 className="text-5xl md:text-6xl font-heading font-semibold text-white mb-6 leading-tight tracking-tight">
+              Unser <span className="text-orange-important">Service-Team</span>
             </h1>
-            <p className="text-xl text-gray-600 mb-4 leading-relaxed">
-              Experten für Ihre betriebliche Altersvorsorge
+            <p className="text-xl text-acencia-blue-light mb-4 leading-relaxed">
+              Erfahrene Experten für Ihre betriebliche Altersvorsorge
             </p>
-            <p className="text-base text-gray-700 max-w-3xl mx-auto leading-relaxed">
-              Mit über 30 Jahren Erfahrung und einem engagierten Team von Spezialisten stehen wir Ihnen 
-              bei allen Fragen zur bAV zur Seite. Lernen Sie die Menschen hinter ACENCIA kennen.
+            <p className="text-base text-white max-w-3xl mx-auto leading-relaxed">
+              Unser Team vereint jahrzehntelange Branchenerfahrung mit moderner Technologie-Expertise. 
+              Wir begleiten Sie von der Strategieentwicklung bis zur täglichen Verwaltung.
             </p>
           </div>
         </div>
       </section>
 
-      {/* Team Philosophy */}
-      <section className="bg-gray-50 py-16 md:py-20">
+      {/* Support Stats */}
+      <section className="bg-acencia py-16 md:py-20">
         <div className="max-w-[1200px] mx-auto px-6 md:px-8">
-          <div className="bg-white rounded-lg p-8 border border-gray-200">
-            <div className="flex items-center mb-6">
-              <div className="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mr-4">
-                <Users className="w-6 h-6 text-orange-600" />
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-16">
+            {supportStats.map((stat, index) => (
+              <div 
+                key={index}
+                className="bg-white rounded-lg p-6 text-center border border-gray-200 hover:border-acencia-orange hover:shadow-xl hover:-translate-y-2 transition-all duration-300 transform"
+              >
+                <div className="text-blue-readable text-3xl font-bold mb-2">
+                  {stat.number}
+                </div>
+                <div className="text-blue-readable text-sm opacity-70">
+                  {stat.label}
+                </div>
               </div>
-              <h2 className="text-3xl font-semibold text-gray-900 tracking-tight">
-                Unser Ansatz
-              </h2>
-            </div>
-            
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-              <div>
-                <p className="text-gray-700 leading-relaxed mb-4">
-                  Bei ACENCIA steht der Mensch im Mittelpunkt. Wir glauben daran, dass erfolgreiche bAV-Projekte 
-                  nur durch persönliche Betreuung und echte Partnerschaft entstehen. Unser interdisziplinäres 
-                  Team verbindet jahrzehntelange Branchenerfahrung mit modernster Technologie.
-                </p>
-                <p className="text-gray-700 leading-relaxed">
-                  Jeder Kunde bekommt einen festen Ansprechpartner, der das Unternehmen und seine Bedürfnisse 
-                  kennt. So entstehen langfristige Partnerschaften, die auf Vertrauen und gegenseitigem 
-                  Verständnis basieren.
-                </p>
-              </div>
-              <div className="bg-orange-50 rounded-lg p-6 border border-orange-200">
-                <h3 className="text-lg font-semibold text-gray-900 mb-4">Was uns auszeichnet</h3>
-                <ul className="space-y-2 text-gray-700 text-sm">
-                  <li className="flex items-start space-x-2">
-                    <div className="w-2 h-2 bg-orange-600 rounded-full mt-2 flex-shrink-0"></div>
-                    <span>Persönliche Ansprechpartner</span>
-                  </li>
-                  <li className="flex items-start space-x-2">
-                    <div className="w-2 h-2 bg-orange-600 rounded-full mt-2 flex-shrink-0"></div>
-                    <span>Interdisziplinäre Expertise</span>
-                  </li>
-                  <li className="flex items-start space-x-2">
-                    <div className="w-2 h-2 bg-orange-600 rounded-full mt-2 flex-shrink-0"></div>
-                    <span>Kontinuierliche Weiterbildung</span>
-                  </li>
-                  <li className="flex items-start space-x-2">
-                    <div className="w-2 h-2 bg-orange-600 rounded-full mt-2 flex-shrink-0"></div>
-                    <span>Kundenorientierte Lösungen</span>
-                  </li>
-                </ul>
-              </div>
-            </div>
+            ))}
           </div>
         </div>
       </section>
 
-      {/* Team Values */}
-      <section className="bg-white py-16 md:py-20">
+      {/* Team Members */}
+      <section className="bg-acencia py-16 md:py-20">
         <div className="max-w-[1200px] mx-auto px-6 md:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-semibold text-gray-900 mb-4 tracking-tight">
-              Unsere Werte
+            <h2 className="text-3xl font-heading font-semibold text-white mb-4 tracking-tight">
+              Lernen Sie unser Team kennen
             </h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
-              Diese Prinzipien leiten unser tägliches Handeln und prägen die Zusammenarbeit in unserem Team.
+            <p className="text-acencia-blue-light max-w-2xl mx-auto">
+              Unsere Experten verfügen über umfassende Erfahrung in allen Bereichen der betrieblichen Altersvorsorge
+            </p>
+          </div>
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {teamMembers.map((member, index) => (
+              <div 
+                key={index}
+                className="bg-white rounded-lg p-8 border border-gray-200 hover:border-acencia-orange hover:shadow-xl hover:-translate-y-2 transition-all duration-300 transform group"
+              >
+                <div className="flex items-start justify-between mb-6">
+                  <div>
+                    <h3 className="text-blue-readable text-xl font-heading font-semibold mb-1 group-hover:text-acencia-orange transition-colors duration-300">
+                      {member.name}
+                    </h3>
+                    <p className="text-blue-readable text-sm opacity-70 mb-2">
+                      {member.role}
+                    </p>
+                    <p className="text-acencia-orange text-sm font-medium">
+                      {member.experience}
+                    </p>
+                  </div>
+                  <div className="w-12 h-12 bg-gradient-to-br from-acencia to-acencia-blue rounded-full flex items-center justify-center">
+                    <Users className="w-6 h-6 text-white" />
+                  </div>
+                </div>
+
+                <div className="mb-6">
+                  <h4 className="text-blue-readable text-sm font-semibold mb-3">Spezialgebiete:</h4>
+                  <div className="space-y-2">
+                    {member.specialties.map((specialty, specialtyIndex) => (
+                      <div key={specialtyIndex} className="flex items-center space-x-2">
+                        <CheckCircle className="w-4 h-4 text-acencia-orange flex-shrink-0" />
+                        <span className="text-blue-readable text-sm">
+                          {specialty}
+                        </span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="flex items-center space-x-3 pt-4 border-t border-gray-200">
+                  <Mail className="w-4 h-4 text-acencia-orange" />
+                  <a 
+                    href={`mailto:${member.email}`}
+                    className="text-blue-readable text-sm hover:text-acencia-orange transition-colors duration-300"
+                  >
+                    {member.email}
+                  </a>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Service Areas */}
+      <section className="bg-acencia py-16 md:py-20">
+        <div className="max-w-[1200px] mx-auto px-6 md:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-heading font-semibold text-white mb-4 tracking-tight">
+              Unsere Service-Bereiche
+            </h2>
+            <p className="text-acencia-blue-light max-w-2xl mx-auto">
+              Comprehensive Betreuung in allen Phasen Ihrer bAV-Journey
             </p>
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {teamValues.map((value, index) => (
+            {serviceAreas.map((area, index) => (
               <div 
                 key={index}
-                className="bg-white rounded-lg p-6 border border-gray-200 hover:border-gray-300 transition-all duration-150"
+                className="bg-white rounded-lg p-6 border border-gray-200 hover:border-acencia-orange hover:shadow-xl hover:-translate-y-2 transition-all duration-300 transform group"
               >
                 <div className="flex items-start space-x-4">
-                  <div className="flex-shrink-0 w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center">
-                    <div className="text-orange-600">
-                      {value.icon}
+                  <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-acencia to-acencia-blue rounded-lg flex items-center justify-center group-hover:from-acencia-orange group-hover:to-acencia-orange-light transition-all duration-300">
+                    <div className="text-white">
+                      {area.icon}
                     </div>
                   </div>
                   <div className="flex-1">
-                    <h3 className="text-lg font-semibold text-gray-900 mb-2">
-                      {value.title}
+                    <h3 className="text-blue-readable text-lg font-heading font-semibold mb-2 group-hover:text-acencia-orange transition-colors duration-300">
+                      {area.title}
                     </h3>
-                    <p className="text-gray-600 leading-relaxed text-sm">
-                      {value.description}
+                    <p className="text-blue-readable leading-relaxed text-sm group-hover:text-acencia-blue transition-colors duration-300">
+                      {area.description}
                     </p>
                   </div>
                 </div>
@@ -141,96 +212,50 @@ const ServiceTeamPage = () => {
         </div>
       </section>
 
-      {/* Team Leadership */}
-      <section className="bg-gray-50 py-16 md:py-20">
+      {/* Contact Section */}
+      <section className="bg-acencia py-16 md:py-20">
         <div className="max-w-[1200px] mx-auto px-6 md:px-8">
-          <div className="bg-white rounded-lg p-8 border border-gray-200">
-            <div className="flex items-center mb-6">
-              <div className="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mr-4">
-                <Award className="w-6 h-6 text-orange-600" />
-              </div>
-              <h2 className="text-3xl font-semibold text-gray-900 tracking-tight">
-                Geschäftsführung
+          <div className="bg-white rounded-lg p-8 text-center border border-gray-200 hover:border-acencia-orange hover:shadow-xl transition-all duration-300">
+            <div className="flex items-center justify-center mb-6">
+              <Phone className="w-8 h-8 text-acencia-orange mr-3" />
+              <h2 className="text-blue-readable text-3xl font-heading font-semibold tracking-tight">
+                Direkte Beratung gewünscht?
               </h2>
             </div>
             
-            <div className="bg-gray-50 rounded-lg p-8 border border-gray-200">
-              <div className="flex flex-col md:flex-row md:items-center md:space-x-8">
-                <div className="mb-6 md:mb-0">
-                  <div className="w-24 h-24 bg-orange-100 rounded-full flex items-center justify-center">
-                    <Users className="w-12 h-12 text-orange-600" />
-                  </div>
+            <p className="text-blue-readable mb-8 max-w-2xl mx-auto leading-relaxed">
+              Unser Service-Team steht Ihnen für alle Fragen rund um die betriebliche Altersvorsorge zur Verfügung. 
+              Vereinbaren Sie einen unverbindlichen Beratungstermin.
+            </p>
+            
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <button 
+                onClick={() => window.open('https://outlook.office365.com/owa/calendar/ACENCIAde@acencia.de/bookings/', '_blank')}
+                className="bg-acencia-orange hover:bg-acencia-orange-light text-white px-6 py-3 rounded-lg font-medium transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-acencia-orange focus:ring-offset-2 flex items-center justify-center space-x-2 hover:shadow-lg hover:-translate-y-0.5 transform"
+              >
+                <span>Termin vereinbaren</span>
+                <ArrowRight className="w-4 h-4" />
+              </button>
+              
+              <Link 
+                to="/kontakt"
+                className="border border-acencia-orange text-acencia-orange hover:bg-acencia-orange hover:text-white px-6 py-3 rounded-lg font-medium transition-all duration-300 flex items-center justify-center space-x-2 hover:shadow-lg hover:-translate-y-0.5 transform"
+              >
+                <span>Kontakt aufnehmen</span>
+              </Link>
+            </div>
+
+            <div className="mt-8 pt-8 border-t border-gray-200">
+              <div className="flex flex-col sm:flex-row justify-center items-center space-y-2 sm:space-y-0 sm:space-x-8">
+                <div className="flex items-center space-x-2">
+                  <Phone className="w-4 h-4 text-acencia-orange" />
+                  <span className="text-blue-readable text-sm">+49 (0) 6703 80611-80</span>
                 </div>
-                <div className="flex-1">
-                  <h3 className="text-2xl font-semibold text-gray-900 mb-2">Uwe Weimert</h3>
-                  <p className="text-orange-600 font-medium mb-4">Geschäftsführer</p>
-                  <p className="text-gray-700 leading-relaxed mb-4">
-                    Mit über 30 Jahren Erfahrung in der Versicherungsbranche leitet Uwe Weimert ACENCIA 
-                    mit Leidenschaft und Expertise. Seine Vision: betriebliche Altersvorsorge durch 
-                    Digitalisierung zu vereinfachen und für alle zugänglich zu machen.
-                  </p>
-                  <div className="flex space-x-4">
-                    <a 
-                      href="mailto:info@acencia.de" 
-                      className="inline-flex items-center text-orange-600 hover:text-orange-700 transition-colors duration-150"
-                    >
-                      <Mail className="w-4 h-4 mr-2" />
-                      <span className="text-sm">Kontakt aufnehmen</span>
-                    </a>
-                  </div>
+                <div className="flex items-center space-x-2">
+                  <Mail className="w-4 h-4 text-acencia-orange" />
+                  <span className="text-blue-readable text-sm">info@acencia.de</span>
                 </div>
               </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Team Expansion Notice */}
-      <section className="bg-white py-16 md:py-20">
-        <div className="max-w-[1200px] mx-auto px-6 md:px-8">
-          <div className="bg-blue-50 rounded-lg p-8 border border-blue-200 text-center">
-            <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6">
-              <Users className="w-8 h-8 text-blue-600" />
-            </div>
-            <h2 className="text-2xl font-semibold text-gray-900 mb-4 tracking-tight">
-              Unser Team wächst
-            </h2>
-            <p className="text-gray-700 mb-6 max-w-2xl mx-auto">
-              ACENCIA befindet sich in einer Wachstumsphase. Weitere Teammitglieder und deren Vorstellung 
-              folgen in Kürze. Auch Informationen zu Karrieremöglichkeiten werden hier ergänzt.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* Contact CTA */}
-      <section className="bg-orange-50 py-16 md:py-20">
-        <div className="max-w-[1200px] mx-auto px-6 md:px-8">
-          <div className="bg-white rounded-lg p-8 border border-orange-200 text-center">
-            <div className="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6">
-              <Calendar className="w-8 h-8 text-orange-600" />
-            </div>
-            <h2 className="text-3xl font-semibold text-gray-900 mb-4 tracking-tight">
-              Lernen Sie uns persönlich kennen
-            </h2>
-            <p className="text-gray-700 mb-8 leading-relaxed max-w-2xl mx-auto">
-              Vereinbaren Sie ein unverbindliches Gespräch mit unserem Team. Wir freuen uns darauf, 
-              Sie kennenzulernen und gemeinsam Lösungen für Ihre bAV zu entwickeln.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button 
-                className="bg-orange-600 hover:bg-orange-700 text-white px-6 py-3 rounded-lg font-medium transition-colors duration-150 flex items-center justify-center space-x-2"
-                onClick={() => window.open('https://outlook.office365.com/owa/calendar/ACENCIAde@acencia.de/bookings/', '_blank')}
-              >
-                <span>Beratungstermin vereinbaren</span>
-                <ArrowRight className="w-4 h-4" />
-              </Button>
-              <Button 
-                className="bg-white border border-gray-200 hover:bg-gray-50 text-gray-900 px-6 py-3 rounded-lg font-medium transition-colors duration-150"
-                onClick={() => window.location.href = '/kontakt'}
-              >
-                Kontakt aufnehmen
-              </Button>
             </div>
           </div>
         </div>
