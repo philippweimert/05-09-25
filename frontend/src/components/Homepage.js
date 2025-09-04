@@ -57,6 +57,21 @@ const Homepage = () => {
       <div className="bg-acencia">
         <section className="max-w-6xl mx-auto px-6 lg:px-8 py-20 lg:py-24">
           <div className="max-w-5xl mx-auto">
+            
+            {/* KRITISCHER TEST - MUSS SICHTBAR SEIN */}
+            <div style={{
+              background: '#ff0000', 
+              color: '#ffffff', 
+              padding: '30px', 
+              textAlign: 'center', 
+              fontSize: '24px', 
+              fontWeight: 'bold',
+              border: '5px solid #00ff00',
+              margin: '20px 0'
+            }}>
+              ⚠️ KRITISCHER TEST: WENN SIE DIES NICHT SEHEN, FUNKTIONIERT DAS FRONTEND NICHT! ⚠️
+            </div>
+            
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
               
               {/* Left Content - Hero Text */}
