@@ -148,41 +148,41 @@ const ContactPage = () => {
               <div className="bg-acencia-blue rounded-lg p-8 border border-acencia-blue-light">
                 <div className="flex items-center mb-6">
                   <div className="w-12 h-12 bg-acencia-orange rounded-lg flex items-center justify-center mr-4">
-                    <Phone className="w-6 h-6 text-orange-600" />
+                    <Phone className="w-6 h-6 text-white" />
                   </div>
-                  <h3 className="text-2xl font-semibold text-gray-900 tracking-tight">
+                  <h3 className="text-2xl font-heading font-semibold text-white tracking-tight">
                     Direkter Kontakt
                   </h3>
                 </div>
                 
                 <div className="space-y-6">
                   <div className="flex items-start space-x-4">
-                    <Phone className="w-5 h-5 text-orange-600 mt-1 flex-shrink-0" />
+                    <Phone className="w-5 h-5 text-acencia-orange mt-1 flex-shrink-0" />
                     <div>
-                      <h4 className="font-semibold text-gray-900 mb-1">Telefon</h4>
-                      <a href="tel:+4967038061180" className="text-orange-600 hover:text-orange-700 transition-colors duration-150">
+                      <h4 className="font-semibold text-white mb-1">Telefon</h4>
+                      <a href="tel:+4967038061180" className="text-acencia-orange hover:text-acencia-orange-light transition-colors duration-150">
                         +49 (0) 6703 80611-80
                       </a>
-                      <p className="text-gray-600 text-sm mt-1">Mo-Fr 9:00-17:00 Uhr</p>
+                      <p className="text-acencia-blue-light text-sm mt-1">Mo-Fr 9:00-17:00 Uhr</p>
                     </div>
                   </div>
                   
                   <div className="flex items-start space-x-4">
-                    <Mail className="w-5 h-5 text-orange-600 mt-1 flex-shrink-0" />
+                    <Mail className="w-5 h-5 text-acencia-orange mt-1 flex-shrink-0" />
                     <div>
-                      <h4 className="font-semibold text-gray-900 mb-1">E-Mail</h4>
-                      <a href="mailto:info@acencia.de" className="text-orange-600 hover:text-orange-700 transition-colors duration-150">
+                      <h4 className="font-semibold text-white mb-1">E-Mail</h4>
+                      <a href="mailto:info@acencia.de" className="text-acencia-orange hover:text-acencia-orange-light transition-colors duration-150">
                         info@acencia.de
                       </a>
-                      <p className="text-gray-600 text-sm mt-1">Antwort innerhalb von 24h</p>
+                      <p className="text-acencia-blue-light text-sm mt-1">Antwort innerhalb von 24h</p>
                     </div>
                   </div>
                   
                   <div className="flex items-start space-x-4">
-                    <MapPin className="w-5 h-5 text-orange-600 mt-1 flex-shrink-0" />
+                    <MapPin className="w-5 h-5 text-acencia-orange mt-1 flex-shrink-0" />
                     <div>
-                      <h4 className="font-semibold text-gray-900 mb-1">Adresse</h4>
-                      <p className="text-gray-700 text-sm">
+                      <h4 className="font-semibold text-white mb-1">Adresse</h4>
+                      <p className="text-white text-sm">
                         ACENCIA GmbH<br />
                         Fasanenweg 5<br />
                         55546 Hackenheim
@@ -193,18 +193,18 @@ const ContactPage = () => {
               </div>
 
               {/* Appointment Booking */}
-              <div className="bg-orange-50 rounded-lg p-8 border border-orange-200">
+              <div className="bg-acencia-orange rounded-lg p-8 border border-acencia-orange-light">
                 <div className="flex items-center mb-4">
-                  <Calendar className="w-8 h-8 text-orange-600 mr-3" />
-                  <h3 className="text-xl font-semibold text-gray-900">
+                  <Calendar className="w-8 h-8 text-white mr-3" />
+                  <h3 className="text-xl font-heading font-semibold text-white">
                     Beratungstermin vereinbaren
                   </h3>
                 </div>
-                <p className="text-gray-700 mb-6 text-sm">
+                <p className="text-acencia-orange-light mb-6 text-sm">
                   Buchen Sie direkt einen unverbindlichen Beratungstermin in unserem Online-Kalender.
                 </p>
                 <Button 
-                  className="w-full bg-orange-600 hover:bg-orange-700 text-white px-4 py-3 rounded-lg font-medium transition-colors duration-150"
+                  className="w-full bg-white hover:bg-acencia-blue-light text-acencia-orange px-4 py-3 rounded-lg font-medium transition-colors duration-150"
                   onClick={() => window.open('https://outlook.office365.com/owa/calendar/ACENCIAde@acencia.de/bookings/', '_blank')}
                 >
                   Termin online buchen
@@ -212,26 +212,26 @@ const ContactPage = () => {
               </div>
 
               {/* Quick Info */}
-              <div className="bg-white rounded-lg p-8 border border-gray-200">
-                <h3 className="text-lg font-semibold text-gray-900 mb-4">
+              <div className="bg-acencia-blue rounded-lg p-8 border border-acencia-blue-light">
+                <h3 className="text-lg font-heading font-semibold text-white mb-4">
                   Das können Sie erwarten
                 </h3>
                 <div className="space-y-3">
                   <div className="flex items-start space-x-3">
-                    <CheckCircle className="w-5 h-5 text-green-600 mt-0.5 flex-shrink-0" />
-                    <span className="text-gray-700 text-sm">Kostenlose Erstberatung</span>
+                    <CheckCircle className="w-5 h-5 text-acencia-orange mt-0.5 flex-shrink-0" />
+                    <span className="text-white text-sm">Kostenlose Erstberatung</span>
                   </div>
                   <div className="flex items-start space-x-3">
-                    <CheckCircle className="w-5 h-5 text-green-600 mt-0.5 flex-shrink-0" />
-                    <span className="text-gray-700 text-sm">Individuelle Lösungsvorschläge</span>
+                    <CheckCircle className="w-5 h-5 text-acencia-orange mt-0.5 flex-shrink-0" />
+                    <span className="text-white text-sm">Individuelle Lösungsvorschläge</span>
                   </div>
                   <div className="flex items-start space-x-3">
-                    <CheckCircle className="w-5 h-5 text-green-600 mt-0.5 flex-shrink-0" />
-                    <span className="text-gray-700 text-sm">Transparente Aufklärung</span>
+                    <CheckCircle className="w-5 h-5 text-acencia-orange mt-0.5 flex-shrink-0" />
+                    <span className="text-white text-sm">Transparente Aufklärung</span>
                   </div>
                   <div className="flex items-start space-x-3">
-                    <CheckCircle className="w-5 h-5 text-green-600 mt-0.5 flex-shrink-0" />
-                    <span className="text-gray-700 text-sm">Keine Verkaufsgespräche</span>
+                    <CheckCircle className="w-5 h-5 text-acencia-orange mt-0.5 flex-shrink-0" />
+                    <span className="text-white text-sm">Keine Verkaufsgespräche</span>
                   </div>
                 </div>
               </div>
