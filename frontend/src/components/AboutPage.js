@@ -145,56 +145,56 @@ const AboutPage = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             
             {/* Company Details */}
-            <div className="bg-acencia-blue rounded-lg p-8 border border-acencia-blue-light">
+            <div className="bg-white rounded-lg p-8 border border-gray-200 hover:border-acencia-orange hover:shadow-xl hover:-translate-y-2 transition-all duration-300 transform">
               <div className="flex items-center mb-6">
-                <div className="w-12 h-12 bg-acencia-orange rounded-lg flex items-center justify-center mr-4">
+                <div className="w-12 h-12 bg-gradient-to-br from-acencia to-acencia-blue rounded-lg flex items-center justify-center mr-4">
                   <Award className="w-6 h-6 text-white" />
                 </div>
-                <h3 className="text-2xl font-heading font-semibold text-white tracking-tight">
+                <h3 className="text-blue-readable text-2xl font-heading font-semibold tracking-tight">
                   Unternehmen
                 </h3>
               </div>
               
-              <div className="space-y-4 text-white">
+              <div className="space-y-4">
                 <div>
-                  <h4 className="font-semibold text-white mb-2">Gründung</h4>
-                  <p className="text-sm">Seit über 30 Jahren am Markt etabliert</p>
+                  <h4 className="font-semibold text-blue-readable mb-2">Gründung</h4>
+                  <p className="text-blue-readable text-sm opacity-70">Seit über 30 Jahren am Markt etabliert</p>
                 </div>
                 
                 <div>
-                  <h4 className="font-semibold text-gray-900 mb-2">Geschäftsführung</h4>
-                  <p className="text-sm">Uwe Weimert</p>
+                  <h4 className="font-semibold text-blue-readable mb-2">Geschäftsführung</h4>
+                  <p className="text-blue-readable text-sm opacity-70">Uwe Weimert</p>
                 </div>
                 
                 <div>
-                  <h4 className="font-semibold text-gray-900 mb-2">Spezialisierung</h4>
-                  <p className="text-sm">Betriebliche Altersvorsorge, Digitalisierung, HR-Technologie</p>
+                  <h4 className="font-semibold text-blue-readable mb-2">Spezialisierung</h4>
+                  <p className="text-blue-readable text-sm opacity-70">Betriebliche Altersvorsorge, Digitalisierung, HR-Technologie</p>
                 </div>
                 
                 <div>
-                  <h4 className="font-semibold text-gray-900 mb-2">Rechtsform</h4>
-                  <p className="text-sm">GmbH, registriert beim Amtsgericht Mainz</p>
+                  <h4 className="font-semibold text-blue-readable mb-2">Rechtsform</h4>
+                  <p className="text-blue-readable text-sm opacity-70">GmbH, registriert beim Amtsgericht Mainz</p>
                 </div>
               </div>
             </div>
 
             {/* Contact Details */}
-            <div className="bg-white rounded-lg p-8 border border-gray-200">
+            <div className="bg-white rounded-lg p-8 border border-gray-200 hover:border-acencia-orange hover:shadow-xl hover:-translate-y-2 transition-all duration-300 transform">
               <div className="flex items-center mb-6">
-                <div className="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mr-4">
-                  <MapPin className="w-6 h-6 text-orange-600" />
+                <div className="w-12 h-12 bg-gradient-to-br from-acencia to-acencia-blue rounded-lg flex items-center justify-center mr-4">
+                  <MapPin className="w-6 h-6 text-white" />
                 </div>
-                <h3 className="text-2xl font-semibold text-gray-900 tracking-tight">
+                <h3 className="text-blue-readable text-2xl font-heading font-semibold tracking-tight">
                   Kontakt
                 </h3>
               </div>
               
               <div className="space-y-6">
                 <div className="flex items-start space-x-4">
-                  <MapPin className="w-5 h-5 text-orange-600 mt-0.5 flex-shrink-0" />
+                  <MapPin className="w-5 h-5 text-acencia-orange mt-0.5 flex-shrink-0" />
                   <div>
-                    <h4 className="font-semibold text-gray-900 mb-1">Adresse</h4>
-                    <p className="text-gray-700 text-sm">
+                    <h4 className="font-semibold text-blue-readable mb-1">Adresse</h4>
+                    <p className="text-blue-readable text-sm opacity-70">
                       ACENCIA GmbH<br />
                       Fasanenweg 5<br />
                       55546 Hackenheim
@@ -203,20 +203,20 @@ const AboutPage = () => {
                 </div>
                 
                 <div className="flex items-start space-x-4">
-                  <Phone className="w-5 h-5 text-orange-600 mt-0.5 flex-shrink-0" />
+                  <Phone className="w-5 h-5 text-acencia-orange mt-0.5 flex-shrink-0" />
                   <div>
-                    <h4 className="font-semibold text-gray-900 mb-1">Telefon</h4>
-                    <a href="tel:+4967038061180" className="text-orange-600 hover:text-orange-700 text-sm transition-colors duration-150">
+                    <h4 className="font-semibold text-blue-readable mb-1">Telefon</h4>
+                    <a href="tel:+4967038061180" className="text-acencia-orange hover:text-acencia-orange-light transition-colors duration-300">
                       +49 (0) 6703 80611-80
                     </a>
                   </div>
                 </div>
                 
                 <div className="flex items-start space-x-4">
-                  <Mail className="w-5 h-5 text-orange-600 mt-0.5 flex-shrink-0" />
+                  <Mail className="w-5 h-5 text-acencia-orange mt-0.5 flex-shrink-0" />
                   <div>
-                    <h4 className="font-semibold text-gray-900 mb-1">E-Mail</h4>
-                    <a href="mailto:info@acencia.de" className="text-orange-600 hover:text-orange-700 text-sm transition-colors duration-150">
+                    <h4 className="font-semibold text-blue-readable mb-1">E-Mail</h4>
+                    <a href="mailto:info@acencia.de" className="text-acencia-orange hover:text-acencia-orange-light transition-colors duration-300">
                       info@acencia.de
                     </a>
                   </div>
