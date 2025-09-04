@@ -68,11 +68,6 @@ const Homepage = () => {
                 </h1>
 
                 {/* Subtitle - Professional */}
-                <div style={{background: '#ff0000', padding: '20px', margin: '20px 0', textAlign: 'center', borderRadius: '10px'}}>
-                  <h2 style={{color: '#ffffff', fontSize: '2rem', fontWeight: 'bold'}}>
-                    ⚠️ WENN SIE DIES SEHEN, FUNKTIONIEREN DIE ÄNDERUNGEN! ⚠️
-                  </h2>
-                </div>
                 <p className="text-xl text-acencia-blue-light mb-8 max-w-2xl leading-relaxed">
                   Automatisieren Sie Ihre betriebliche Altersvorsorge komplett
                 </p>
