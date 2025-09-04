@@ -48,24 +48,24 @@ const ContactPage = () => {
         </div>
       </section>
 
-      <section className="bg-gray-50 py-16 md:py-20">
+      <section className="bg-acencia py-16 md:py-20">
         <div className="max-w-[1200px] mx-auto px-6 md:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             
             {/* Contact Form */}
-            <div className="bg-white rounded-lg p-8 border border-gray-200">
+            <div className="bg-acencia-blue rounded-lg p-8 border border-acencia-blue-light">
               <div className="flex items-center mb-6">
-                <div className="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mr-4">
-                  <Send className="w-6 h-6 text-orange-600" />
+                <div className="w-12 h-12 bg-acencia-orange rounded-lg flex items-center justify-center mr-4">
+                  <Send className="w-6 h-6 text-white" />
                 </div>
-                <h2 className="text-3xl font-semibold text-gray-900 tracking-tight">
+                <h2 className="text-3xl font-heading font-semibold text-white tracking-tight">
                   Nachricht senden
                 </h2>
               </div>
               
               <form onSubmit={handleSubmit} className="space-y-6">
                 <div>
-                  <label htmlFor="name" className="block text-sm font-medium text-gray-900 mb-2">
+                  <label htmlFor="name" className="block text-sm font-medium text-white mb-2">
                     Name *
                   </label>
                   <input
@@ -75,13 +75,13 @@ const ContactPage = () => {
                     required
                     value={formData.name}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 bg-white border border-gray-200 rounded-lg text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent transition-all duration-150"
+                    className="w-full px-4 py-3 bg-acencia-blue-light border border-acencia-blue-light rounded-lg text-acencia placeholder-acencia-blue-light focus:outline-none focus:ring-2 focus:ring-acencia-orange focus:border-transparent transition-all duration-150"
                     placeholder="Ihr vollständiger Name"
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="email" className="block text-sm font-medium text-gray-900 mb-2">
+                  <label htmlFor="email" className="block text-sm font-medium text-white mb-2">
                     E-Mail *
                   </label>
                   <input
@@ -91,13 +91,13 @@ const ContactPage = () => {
                     required
                     value={formData.email}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 bg-white border border-gray-200 rounded-lg text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent transition-all duration-150"
+                    className="w-full px-4 py-3 bg-acencia-blue-light border border-acencia-blue-light rounded-lg text-acencia placeholder-acencia-blue-light focus:outline-none focus:ring-2 focus:ring-acencia-orange focus:border-transparent transition-all duration-150"
                     placeholder="ihre.email@unternehmen.de"
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="company" className="block text-sm font-medium text-gray-900 mb-2">
+                  <label htmlFor="company" className="block text-sm font-medium text-white mb-2">
                     Unternehmen
                   </label>
                   <input
@@ -106,13 +106,13 @@ const ContactPage = () => {
                     name="company"
                     value={formData.company}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 bg-white border border-gray-200 rounded-lg text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent transition-all duration-150"
+                    className="w-full px-4 py-3 bg-acencia-blue-light border border-acencia-blue-light rounded-lg text-acencia placeholder-acencia-blue-light focus:outline-none focus:ring-2 focus:ring-acencia-orange focus:border-transparent transition-all duration-150"
                     placeholder="Ihr Unternehmen (optional)"
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="message" className="block text-sm font-medium text-gray-900 mb-2">
+                  <label htmlFor="message" className="block text-sm font-medium text-white mb-2">
                     Nachricht *
                   </label>
                   <textarea
@@ -122,20 +122,20 @@ const ContactPage = () => {
                     rows={5}
                     value={formData.message}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 bg-white border border-gray-200 rounded-lg text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent transition-all duration-150 resize-vertical"
+                    className="w-full px-4 py-3 bg-acencia-blue-light border border-acencia-blue-light rounded-lg text-acencia placeholder-acencia-blue-light focus:outline-none focus:ring-2 focus:ring-acencia-orange focus:border-transparent transition-all duration-150 resize-vertical"
                     placeholder="Beschreiben Sie Ihr Anliegen..."
                   />
                 </div>
 
                 <Button 
                   type="submit"
-                  className="w-full bg-orange-600 hover:bg-orange-700 text-white px-6 py-3 rounded-lg font-medium transition-colors duration-150 flex items-center justify-center space-x-2"
+                  className="w-full bg-acencia-orange hover:bg-acencia-orange-light text-white px-6 py-3 rounded-lg font-medium transition-colors duration-150 flex items-center justify-center space-x-2"
                 >
                   <Send className="w-4 h-4" />
                   <span>Nachricht senden</span>
                 </Button>
 
-                <p className="text-xs text-gray-500">
+                <p className="text-xs text-acencia-blue-light">
                   * Pflichtfelder. Ihre Daten werden vertraulich behandelt und nicht an Dritte weitergegeben.
                 </p>
               </form>
@@ -145,9 +145,9 @@ const ContactPage = () => {
             <div className="space-y-8">
               
               {/* Direct Contact */}
-              <div className="bg-white rounded-lg p-8 border border-gray-200">
+              <div className="bg-acencia-blue rounded-lg p-8 border border-acencia-blue-light">
                 <div className="flex items-center mb-6">
-                  <div className="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mr-4">
+                  <div className="w-12 h-12 bg-acencia-orange rounded-lg flex items-center justify-center mr-4">
                     <Phone className="w-6 h-6 text-orange-600" />
                   </div>
                   <h3 className="text-2xl font-semibold text-gray-900 tracking-tight">
