@@ -152,10 +152,10 @@ const Homepage = () => {
                         className="group bg-white border border-gray-200 rounded-lg p-4 hover:border-acencia-orange hover:shadow-lg hover:-translate-y-1 transition-all duration-300 hover:bg-gray-50"
                       >
                         <div className="text-center">
-                          <h4 style={{color: '#001f3c', fontWeight: '600', fontSize: '14px'}} className="mb-1 group-hover:text-acencia-orange transition-colors duration-300">
+                          <h4 className="text-blue-readable mb-1 group-hover:text-acencia-orange transition-colors duration-300" style={{fontSize: '14px', fontWeight: '600'}}>
                             {area.title}
                           </h4>
-                          <p style={{color: '#001f3c', fontSize: '12px'}} className="group-hover:text-acencia-orange transition-colors duration-300">
+                          <p className="text-blue-readable group-hover:text-acencia-orange transition-colors duration-300" style={{fontSize: '12px'}}>
                             {area.subtitle}
                           </p>
                         </div>
