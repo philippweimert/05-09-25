@@ -29,20 +29,20 @@ const AboutPage = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-acencia">
       <Header />
       
-      {/* Hero Section - Apple-like */}
-      <section className="bg-white py-16 md:py-24">
+      {/* Hero Section - ACENCIA Design */}
+      <section className="bg-acencia py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-6 md:px-8">
           <div className="text-center mb-16">
-            <h1 className="text-5xl md:text-6xl font-semibold text-gray-900 mb-6 leading-tight tracking-tight">
-              Über <span className="text-orange-600">ACENCIA</span>
+            <h1 className="text-5xl md:text-6xl font-heading font-semibold text-white mb-6 leading-tight tracking-tight">
+              Über <span className="text-acencia-orange">ACENCIA</span>
             </h1>
-            <p className="text-xl text-gray-600 mb-4 leading-relaxed">
+            <p className="text-xl text-acencia-blue-light mb-4 leading-relaxed">
               Ihr Partner für digitale betriebliche Altersvorsorge
             </p>
-            <p className="text-base text-gray-700 max-w-3xl mx-auto leading-relaxed">
+            <p className="text-base text-white max-w-3xl mx-auto leading-relaxed">
               Seit über 30 Jahren begleiten wir Unternehmen und deren Mitarbeiter bei der Gestaltung 
               und Verwaltung der betrieblichen Altersvorsorge. Mit Innovation und Expertise machen wir bAV einfach.
             </p>
@@ -51,12 +51,12 @@ const AboutPage = () => {
       </section>
 
       {/* Mission Section */}
-      <section className="bg-gray-50 py-16 md:py-20">
+      <section className="bg-acencia py-16 md:py-20">
         <div className="max-w-[1200px] mx-auto px-6 md:px-8">
-          <div className="bg-white rounded-lg p-8 border border-gray-200">
+          <div className="bg-acencia-blue rounded-lg p-8 border border-acencia-blue-light">
             <div className="flex items-center mb-6">
-              <div className="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mr-4">
-                <Lightbulb className="w-6 h-6 text-orange-600" />
+              <div className="w-12 h-12 bg-acencia-orange rounded-lg flex items-center justify-center mr-4">
+                <Lightbulb className="w-6 h-6 text-white" />
               </div>
               <h2 className="text-3xl font-semibold text-gray-900 tracking-tight">
                 Unsere Mission
