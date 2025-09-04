@@ -27,20 +27,20 @@ const ContactPage = () => {
   };
 
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-acencia">
       <Header />
       
       {/* Hero Section */}
-      <section className="bg-white py-16 md:py-24">
+      <section className="bg-acencia py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-6 md:px-8">
           <div className="text-center mb-16">
-            <h1 className="text-5xl md:text-6xl font-semibold text-gray-900 mb-6 leading-tight tracking-tight">
-              <span className="text-orange-600">Kontakt</span> aufnehmen
+            <h1 className="text-5xl md:text-6xl font-heading font-semibold text-white mb-6 leading-tight tracking-tight">
+              <span className="text-acencia-orange">Kontakt</span> aufnehmen
             </h1>
-            <p className="text-xl text-gray-600 mb-4 leading-relaxed">
+            <p className="text-xl text-acencia-blue-light mb-4 leading-relaxed">
               Wir freuen uns auf Ihre Nachricht
             </p>
-            <p className="text-base text-gray-700 max-w-2xl mx-auto leading-relaxed">
+            <p className="text-base text-white max-w-2xl mx-auto leading-relaxed">
               Haben Sie Fragen zur betrieblichen Altersvorsorge oder möchten Sie mehr über unsere digitalen 
               Lösungen erfahren? Kontaktieren Sie uns – wir beraten Sie gerne.
             </p>
